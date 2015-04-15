@@ -4,21 +4,21 @@ For most sgRNA designs, the Cas9 breaks induced short insertions and deletions, 
 
 However, we didn't have time to finish those models before ordering our sgRNA constructs, so we decided to design targets for several possible situations.
 
-#### Targeting P1, P3, P5, P6
+#### I. Targeting P1, P3, P5, P6
 
 We chose to target these genes because they have well-established functions related to the dynamics of CaMV inside the plant cell. P2 is not examined because it is related to interactions with the aphid vector and P4 has a number of isomorphisms that make it somewhat impractical for targeting. You can see more about the functions of each of these genes on the [[Cauliflower Mosaic Virus]] wiki page.
 
-#### Target just P6
+#### II. Multiple targets on P6
 
-P6 trans-activates the 35s mRNA and is reponsible for many of the viral defenses against the plant cell, making it the obvious choice if only a single gene is targeted. We sort of hope that by 
+P6 trans-activates the 35s mRNA and is reponsible for many of the viral defenses against the plant cell, making it the obvious choice if only a single gene is targeted. By placing 
 
-#### Target Promoters using dCas9
+#### III. Target non-coding locations around promoter
+
+This design is intended to give us information about the destructive effect that comes from double-stranded breaks alone. If CRISPR immunity is mainly conferred by frameshift mutations or small deletions caused by NHEJ, we wouldn't expect this design to offer much reduction in virulence. However, if CRISPR immunity is mainly conferred by degradation of cleaved DNA, we would still expect a significant reduction in virulence.
+
+#### IV. Reduce mRNA transciption using dCas9
 
 It's possible that NHEJ is insufficiently error-prone to eliminate the viruses at the pace we need or that NHEJ introduces non-destructive mutations that nonetheless change the DNA sequence and prevent the sgRNA targets from recognizing the sites for a second cut. If this is the case, suppression of the 35S promoter using dCas9 might do more to prevent virulence that cleavage using Cas9.
-
-#### Target non-coding locations
-
-This design is intended to validate our sgRNA selection protocol and to give us information about the destructive effect that comes from double-stranded breaks alone. If CRISPR immunity is mainly conferred by frameshift mutations or small deletions caused by NHEJ, we wouldn't expect this design to offer much reduction in virulence. However, if CRISPR immunity is mainly conferred by degradation of cleaved DNA, we would still expect a significant reduction in virulence.
 
 ## sgRNA Selection Criteria
 
@@ -40,6 +40,10 @@ We really don't want to cut apart the plant.
 
 Someone needs to read the Doench paper though and write this section.
 Created 4 designs after learning about NHEJ:
+
+#### Non-overlapping
+
+Matters for Cas9 (mutations kill both) and dCas9 (overlaps/interference)
 
 ## Protocol
 
