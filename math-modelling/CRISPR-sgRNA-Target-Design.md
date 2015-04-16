@@ -6,15 +6,15 @@ However, we didn't have time to finish those models before ordering our sgRNA co
 
 #### I. Targeting P1, P3, P5, P6
 
-We chose to target these genes because they have well-established functions related to the dynamics of CaMV inside the plant cell. P2 is not examined because it is related to interactions with the aphid vector and P4 has a number of isomorphisms that make it somewhat impractical for targeting. You can see more about the functions of each of these genes on the [[Cauliflower Mosaic Virus]] wiki page.
+We chose to target these genes because they have well-established functions related to the dynamics of CaMV inside the plant cell. P2 is not targeted because it is related to interactions with the aphid vector and P4 has a number of isomorphisms that make it somewhat impractical for targeting. You can see more about the functions of each of these genes on the [[Cauliflower Mosaic Virus]] wiki page.
 
 #### II. Multiple targets on P6
 
-P6 trans-activates the 35s mRNA and is reponsible for many of the viral defenses against the plant cell, making it the obvious choice if only a single gene is targeted. By placing 
+P6 trans-activates the 35s mRNA and is responsible for many of the viral defences against the plant cell, making it the obvious choice if only a single gene is targeted. By placing a number of targets on P6, we hope we might disrupt its activity more immediately and induce large deletions when multiple cuts occur at one.
 
 #### III. Target non-coding locations around promoter
 
-This design is intended to give us information about the destructive effect that comes from double-stranded breaks alone. If CRISPR immunity is mainly conferred by frameshift mutations or small deletions caused by NHEJ, we wouldn't expect this design to offer much reduction in virulence. However, if CRISPR immunity is mainly conferred by degradation of cleaved DNA, we would still expect a significant reduction in virulence.
+This design lets us examine whether large deletions may be created by flanking a region with Cas9 sites and whether double-stranded breaks alone are descrutive. If CRISPR immunity is mainly conferred by frameshift mutations or small deletions caused by NHEJ, we wouldn't expect this design to offer much reduction in virulence. However, if CRISPR immunity is mainly conferred by degradation of cleaved DNA or large deletions between neighbouring cut sites, we would still expect a significant reduction in virulence. If we see a significant reduction in virulence with this design, we'll have to examine the DNA structure to see if there are large deletions.
 
 #### IV. Reduce mRNA transciption using dCas9
 
@@ -26,7 +26,7 @@ To select the sgRNA targets, we ran the CaMV genomic sequence through the [Bench
 
 #### Genome Position
 
-Subsetting to the ranges mentioned above, but also placing near the begining of the gene.
+The goal with many of the designs is to target a specific gene or genes and induce frameshift mutations. Previous research (Doench et al. 2014) suggests that any frameshifts within the first 50% of a gene should be deleterious enough to prevent it from producing a functional protein- for Design I we used a more stringent cut-off of the first 40% of the gene after looking at the functionality of the CaMV transcripts. The targets for Designs II-IV were subset by location (correct protein, non-coding) but didn't have to all be near the beginning of the gene.
 
 #### Conservation
 
@@ -47,7 +47,9 @@ Matters for Cas9 (mutations kill both) and dCas9 (overlaps/interference)
 
 ## Protocol
 
-Include links to data along with steps followed (reproducibility!)
+To include: links to data along with steps followed (reproducibility!)
 
 ### References
+Doench,	J.G., Hartenian, E., Graham, D.B., Tothova, Z., Hegde,	M., Smith, I. et al. (2014). *Rational design of highly active sgRNAs for CRISPR-Cas9–mediated gene inactivation*. Nature Biotechnology, 32, 1262–1267. doi:10.1038/nbt.3026
 Seeger, C. and Sohn, J.A. (2014). *Targeting Hepatitis B Virus With CRISPR/Cas9*. Molecular Therapy- Nucleic Acids. 3, e216. doi: 10.1038/mtna.2014.68
+
