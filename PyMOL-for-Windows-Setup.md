@@ -1,5 +1,3 @@
-Setting up PyMOL on Windows
-
 Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyMOL
 
 1. Download Python 2.7 from https://www.python.org/downloads/ (Make sure to add python to your path)
