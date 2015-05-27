@@ -16,6 +16,8 @@ In nature, CaMV is spread by aphids and mostly targets brassica crops such as ca
 
 *include image of replication cycle*
 
+In the process the following is done, the virus infects the cell and sends the viron genome into the nucleus of the cell which would get turned into mini chromosomes by the histones in the cell.  These mini chromosomes would then get translated into its corresponding RNA pieces 35S and 19S namely by RNA Polymerase II.  Once that is complete the 19S RNA piece is translated into the P6 protein in which once it hits some density, it would come together to create a cytoplasmic viral factory which would trans activate the 35S RNA piece to make P1 to P5 proteins.  In this process, the virus genome is also created and put into the virus and the virus particle is created(Khelifa et al. 2010, Yasaka et al. 2014).
+
 The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010). 
 
 ### References
