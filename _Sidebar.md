@@ -1,7 +1,15 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
+**Lab & Design Documentation**
+* [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
+
 **Math Modelling**
 
 [Cauliflower Mosaic Virus Genome & Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)  
 [PyMOL for Windows Setup](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-for-Windows-Setup)
+
+**Teamwide Documentation**
+
+[Outreach Activities](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)
+[Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)
