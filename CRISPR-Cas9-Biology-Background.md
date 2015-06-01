@@ -12,7 +12,7 @@
 
 Include:
 * Searches for PAM sites, then binds guide (Sternberg et al.)
-* Binding to sequences that are somewhat off-target
+* Binding to sequences that are somewhat off-target (http://crispr.mit.edu/about)
 * Cas9 protein stays bound after cutting to transcript
 
 ### Proposed Model Overview
