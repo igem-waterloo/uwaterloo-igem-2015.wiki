@@ -1,7 +1,7 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
 **Lab & Design Documentation**
-* [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
+[Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
 
 **Math Modelling**
 
@@ -11,5 +11,5 @@
 
 **Teamwide Documentation**
 
-[Outreach Activities](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)
+[Outreach](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)  
 [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)
