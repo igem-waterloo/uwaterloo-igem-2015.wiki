@@ -14,3 +14,4 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 * [Outreach Activities](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)
 * [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)
+* [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
