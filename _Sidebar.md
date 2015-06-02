@@ -12,5 +12,5 @@
 **Teamwide Documentation**
 
 [Outreach](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)  
-[Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)
+[Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)  
 [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
