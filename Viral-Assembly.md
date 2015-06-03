@@ -2,4 +2,6 @@ We want a full network for assembly. Players include ungapped DNA, regular DNA, 
 
 Some discussion of a short-term stochastic model and a long-term mass-action ODE model. 
 
+Should also discuss other in-cell viral models here.
+
 We plan to formulate models without cas9 effects to start.
