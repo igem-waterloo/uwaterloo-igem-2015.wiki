@@ -26,17 +26,17 @@ These two different modeling approaches both tackle the difficult issue of withi
 
 ### Differences compared to CaMV and _arabidopsis_
 
-(This section is more a compilation of rough notes, but it's important to track these differences.)
+(This section is more a compilation of rough notes, but it's important to track these differences. These quotes are all direct from [2] of 'Existing Models')
 
-“Moreover, this array of plant immune mechanisms probably contributes to the relatively low between-host variation typically found in experimental settings [4]”.
+“Moreover, this array of plant immune mechanisms probably contributes to the relatively low between-host variation typically found in experimental settings [1]”.
 
-“For Cauliflower mosaic virus (CaMV), MOI was reported to vary from 2 to 13 over time, and most cells were infected [3]. Furthermore, for CaMV virion concentrations in vascular tissue are correlated to MOI [5]”
+“For Cauliflower mosaic virus (CaMV), MOI was reported to vary from 2 to 13 over time, and most cells were infected [3 in 'Existing Models']. Furthermore, for CaMV virion concentrations in vascular tissue are correlated to MOI [2]”
 
-“On the other hand, in a similar model-selection-based analysis for TMV and CaMV MOI, two viruses that also move by cell-to-cell movement, spatial aggregation only marginally improved model fit for both datasets [6].”
+“On the other hand, in a similar model-selection-based analysis for TMV and CaMV MOI, two viruses that also move by cell-to-cell movement, spatial aggregation only marginally improved model fit for both datasets [3].”
 
 4.	Zwart MP, Daròs JA, Elena SF. 2012 Effects of potyvirus effective population size in inoculated leaves on viral accumulation and the onset of symptoms. J. Virol. 86, 9737–9747. (doi:10.1128/JVI.00909-12)
 
-5.	Gutie´rrez S, Yvon M, Pirolles E, Garzo E, Fereres A, et al. (2012) Circulating virus load determines the size of bottlenecks in viral populations progressing within a host. PLoS Pathog 8: e1003009.
+5.	Gutierrez S, Yvon M, Pirolles E, Garzo E, Fereres A, et al. (2012) Circulating virus load determines the size of bottlenecks in viral populations progressing within a host. PLoS Pathog 8: e1003009.
 
 6.	Zwart MP, Tromas N, Elena SF (2013) Model-selection-based approach for calculating cellular multiplicity of infection during virus colonization of multicellular hosts. PLoS ONE 8: e64657. 
 
