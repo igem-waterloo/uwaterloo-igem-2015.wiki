@@ -2,6 +2,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 ## Lab & Design Documentation
 * [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
+* [sgRNA Scaffold Redesign](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Scaffold-Redesign)
 
 ## Math Modelling Documentation
 
