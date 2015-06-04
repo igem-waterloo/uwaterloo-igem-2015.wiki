@@ -50,6 +50,6 @@ Matters for Cas9 (mutations kill both) and dCas9 (overlaps/interference)
 To include: links to data along with steps followed (reproducibility!)
 
 ### References
-Doench,	J.G., Hartenian, E., Graham, D.B., Tothova, Z., Hegde,	M., Smith, I. et al. (2014). *Rational design of highly active sgRNAs for CRISPR-Cas9–mediated gene inactivation*. Nature Biotechnology, 32, 1262–1267. doi:10.1038/nbt.3026
-Seeger, C. and Sohn, J.A. (2014). *Targeting Hepatitis B Virus With CRISPR/Cas9*. Molecular Therapy- Nucleic Acids. 3, e216. doi: 10.1038/mtna.2014.68
+1. Doench, J.G., Hartenian, E., Graham, D.B., Tothova, Z., Hegde, M., Smith, I. et al. (2014). *Rational design of highly active sgRNAs for CRISPR-Cas9–mediated gene inactivation*. Nature Biotechnology, 32, 1262–1267. doi:10.1038/nbt.3026
+2. Seeger, C. and Sohn, J.A. (2014). *Targeting Hepatitis B Virus With CRISPR/Cas9*. Molecular Therapy- Nucleic Acids. 3, e216. doi: 10.1038/mtna.2014.68
 
