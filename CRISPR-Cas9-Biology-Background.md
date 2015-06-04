@@ -16,6 +16,17 @@ An important first point to mention is that there is evidence Cas9 does not beha
 
 Still, its activities are well understood. The Cas9 protein requires two guide RNA pieces, the CRISPR RNA (crRNA) and a trans-activating tracrRNA. Once all the components are assembled, Cas9 then simply diffuses in three dimensions until finding PAM sites. In the case we are considering these sites are simple three base pair guides of the form NGG. If the complex binds to DNA without a PAM site, it rapidly decouples and continues searching for a site. Following the recognition of PAM sites on a DNA strand, the Cas9-RNA seems to rely upon thermal energy and enzymatic activation by the PAM site to decouple the DNA strands before moving along searching for a sequence matching the guide RNA, typically adjacent to the PAM site. Unfortunately, due to the duplicity of many different sequences within a genome, as well as the possibility for the guide RNA to bond to sequences which are not quite exact, we expect some off-target effects. It is likely we will experience Cas9 cutting where it shouldn’t. While we chose sgRNA targets deliberately to minimize this risk, in particular to minimize the commonalities of chosen targets to the Arabidopsis genome, these effects will still be present and will reduce the efficiency of the Cas9 system in targeting the viral DNA.
 
+## Pathways/Outcomes After a Cut
+
+After a cut has occurred, the plant will try to repair the viral DNA through non-homologous end joining. This process can result in a number of different outcomes. Identifying these is a crucial first step in forming the model since they define the level of damage inflicted on the virus.
+
+* The first outcome is an "indel" resulting in a frameshift. CRISPR cuts have been shown to produce small insertions or deletions during the repair process (Seeger and Sohn) and the resulting frameshifts have been observed to damage CaMV (Love at al.) These indels vary in size from 1 to over 30 nucleotides and are likely do to errors in the NHEJ process.
+* The second outcome is no frameshift. This happens either when the cut is perfectly repaired or when there is an indel of a multiple of three nucleotides. This will not alter the reading frame and, unless there is a sufficiently large deletion, will presumably not harm the virus.
+* A third outcome is a large deletion. Since we are targeting multiple sites on the viral genome, it is possible that two sufficiently close sites will be cut simultaneously and their ends joined together. This would remove the entire region between the cuts which should prevent it from producing working proteins.
+* Finally, after a cut has been repaired, if the resulting sequence is sufficiently similar to the original sequence (small or no indel), the Cas9 may be able to target it again. This may either induce a frameshift where there wasn't one or potentially repair a frameshift by inserting or deleting a complementary number of nucleotides.
+
+It should be noted that the Cas9 protein may not unbind quickly after making a cut. This could slow or alter the NHEJ process or perhaps prevent other Cas9s from binding to the target. This unbinding process will be an important area of research for our model.
+
 ### Proposed Model Overview
 
 * **OUTPUT** = valid genomic transcripts created over time (include valid in terms of which genes)
