@@ -1,6 +1,30 @@
+PyRosetta
+Adapted from https://drive.google.com/viewerng/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxweXJvc2V0dGF8Z3g6NjA4OWZhYjZlN2YyOWZiNQ
+
+PyRosetta is fairly simple to install on Windows, assuming Python is installed. However, it does take large amounts of RAM (you'll need a computer with >4GB), so you may need to use the Linux version for older computers.
+
+1. Download Python 2.7. You **MUST** use the 64-bit version. Link: https://www.python.org/downloads/ (Make sure to select the option to add python to your path)
+1. Install iPython. Open a command prompt, and type python -m pip install ipython. This should download and install ipython in one step.
+1. Get pyreadline from https://pypi.python.org/pypi/pyreadline/2.0 (Download the 64-bit version, pyreadline-2.0.win-amd64.exe). Run the exe once download is complete. (This provides a bunch of tab-completion and other handy features, it isn't necessary, but you want it.)
+1. Get a PyRosetta license. These are free for academic/non-commercial use. Go to: http://c4c.uwc4c.com/express_license_technologies/pyrosetta
+1. Once your license is processed (which should only take a couple minutes), you'll receive an email with a username and password and, a link to the download.
+1. Download the most recent version of the PyRosetta windows. You'll want the exe for the highest numbered **release** version (i.e. PyRosetta.Windows.64Bit.monolith.mode=release.branch=release-r##.exe).
+1. When the download completes, run the exe to install PyRosetta
+1. Two shortcut should appear on the desktop, one for "iPython PyRosetta shell" and on for "PyMOL PyRosetta Link". Delete the second one, as that link method is not the one we'll be using.
+1. Open the ipython shell using the remaining shortcut. type:
+
+     from rosetta import *
+     rosetta.init()
+1. If you get a message ending with something like
+
+     core.init.random: RandomGenerator:init: Normal mode, seed=-1088387864 RG_type=mt19937
+
+You've successfully installed PyRosetta.
+
+PyMOL
+
 Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyMOL
 
-1. Download Python 2.7 (MAKE SURE TO USE THE 64BIT version!) from https://www.python.org/downloads/ (Make sure to add python to your path)
 1. Create a folder (e.g. C:\PyMOL_Install) to hold the files
 1. From http://www.lfd.uci.edu/~gohlke/pythonlibs/ download:
      * pymol-1.7.6.0-cp27-none-win_amd64.whl
