@@ -1,3 +1,11 @@
+*things to fix*
+* No content?
+* This page is for bio background, may link to Viral Assembly page and model
+
+## Viral motion through plants
+
+## Signaling and defenses
+
 # To be written.
 
 ## CaMV Entry into Cells
