@@ -48,8 +48,11 @@ Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al
 P6 protein in CaMV  is responsible for suppressing the hypersensitive response, RNA silencing, and salicylic acid-response defence signalling. Several in-frame mutated versions of the CaMV virus were tested and their results follow: (first is control, non-mutated)
 
 CaMV - Symptoms appearing 13 days post-infection, stunting, leaf distortion at 28 days
+
 CaMV-TAVD2 - mutation in subdomain 1b, no symptoms, no viral load could be detected
+
 CaMV-TAVD3 - mutation in subdomain 1b, no symtoms (mostly; occasional minor ones appeared near 28 day mark), near normal viral load detected (!)
+
 CaMV-TAVD6 - mutation in miniTAV domain, cannot replicate in turnip. No viral load detected.
 (Laird et al, 2013)
 
@@ -75,7 +78,7 @@ Secondary signals in arabidopsis include salicylic acid, ethylene, jasmonic acid
 
 The presentation in plants tends to be the formation of necrotic lesions at the site of pathogen entry due to hypersensitive response. When successful, the plant noticeably more resistant to lesion formation in the future. (Klessig et al, 2000)
 
-Block quote from Klessig et al that I will condense and re-write (goes into more detail on above, with specific compounds):
+Block quote from Klessig et al that I will condense and re-write (goes into more detail on above, with specific compound types):
 One of the earliest responses activated after host plant recognition of an Avr protein or a non-host specific elicitor is the oxidative burst, in which levels of reactive oxygen species (ROS) rapidly increase (3,4). Other rapid responses include the cross-linking of cell wall proteins, the activation of protein kinases, and the increased expression of various plant protectant and defense genes (5, 6). Some of these genes encode peroxidases, glutathione S-transferases, proteinase inhibitors, and various biosynthetic enzymes, such as phenylalanine ammonia lyase (PAL). PAL is the first enzyme in the phenylpropanoid pathway, which is involved in the synthesis of low molecular weight, antimicrobial compounds known as phytoalexins.
 At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
 
