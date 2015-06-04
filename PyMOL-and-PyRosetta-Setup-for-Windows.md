@@ -50,11 +50,8 @@ Adapted from http://www.pyrosetta.org/pymol_mover-tutorial
      run C:\Program Files\PyRosetta\PyMOLPyRosettaServer.py
 
 1. You should see a message just above saying:
-
-     PyMOL <---> PyRosetta link started!
-
-     at 127.0.0.1 port 65000
-
+     `PyMOL <---> PyRosetta link started!`
+     `at 127.0.0.1 port 65000`
 If it doesn't work, check if PyRosetta installed to the above path (which it should have if you followed the instructions on this page). If the path is different, modify the run command to match.
 
 1. Go to the 'File' menu and select  'Edit pymolrc'
