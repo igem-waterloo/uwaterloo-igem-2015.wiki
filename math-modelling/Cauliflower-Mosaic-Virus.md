@@ -115,9 +115,9 @@ The primary differences are that the dsDNA in HBV must be processed to produce c
 
 ### References
 
-Adie, Bruce A.T. et al., (2007). *ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis*. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
-Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
-Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
-Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
-Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
+1. Adie, Bruce A.T. et al., (2007). *ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis*. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
+2. Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
+3. Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
+4. Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
+5. Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
 *The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
