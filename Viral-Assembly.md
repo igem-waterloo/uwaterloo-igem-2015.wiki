@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 We want a full network for assembly. Players include ungapped DNA, regular DNA, 35s transcript, 19s transcript, mutated DNA and transcripts (later on), P1 to P6. Need to describe how these all interact to lead to viable viral capsids.
 
@@ -8,7 +8,9 @@ Should also discuss other in-cell viral models here.
 
 We plan to formulate models without cas9 effects to start.
 
-### Relevant Models of Intracellular Viral Assembly
+## Relevant Models of Intracellular Viral Assembly
+
+Here we investigate published models of viral assembly so we may be able to produce our own.
 
 #### TuMV Model
 
@@ -56,7 +58,7 @@ The primary differences are that the dsDNA in HBV must be processed to produce c
 I might put a table here to summarize them.
 Also summarize everything we've learned about intracellular viral assembly modelling.
 
-### A First Attempt at Modelling CaMV Assembly
+## A First Attempt at Modelling CaMV Assembly
 
 We first attempt a simple ODE model to describe viral assembly.
 
@@ -76,4 +78,26 @@ We denote each as follows:
 * P6 = [ Protein 6 ]
 * v = [ virion ]
 
-### References
+#### Interactions Between State Variables
+
+* dsDNA is transcribed at a rate alpha_35S to produce 35S RNA
+* dsDNA is transcribed at a rate alpha_19S to produce 19S RNA
+* 19S is translated at a rate beta_P6 to produce P6
+* P6 somehow activates production of P1-P5 from 35S RNA...this is unclear
+* P5 reverse transcribes 35S RNA to produce dsDNA at a rate I will name later
+* P4 packages the dsDNA at some other rate with no parameter yet
+
+#### Interaction of State Variables
+
+This section may be used to determine how many terms each ODE will have. We will determine the form of these terms when the interactions become more clear.
+
+* dsDNA is produced in only one way (reverse transcription) and consumed two ways (packaging and degradation)
+* 19S RNA is produced one way (transcription) and consumed one way (degradation)
+* 35S RNA is produced one way (transcription) and consumed one way (degradation)
+* Each protein (except P4) is produced one way (translation) and consumed one way (degradation)
+* P4 is produced one way (translation) and consumed two ways (packaging and degradation) 
+* Virions are produced one way (packaging) and consumed one or two way (degradation and maybe emission from the cell)
+
+From this I conclude the dsDNA and P4 ODEs will each have three terms, the RNA and non-P4 protein ODEs will each have two terms, and the viral particle will have either two or three. Most terms will be assumed to follow mass action kinetics.
+
+## References
