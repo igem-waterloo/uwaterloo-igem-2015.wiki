@@ -21,7 +21,7 @@ Unfortunately, for Mac users that use either homebrew, fink, or macports, PyRose
 
 # PyMol Install
 ## Installing the GUI
-Although the latest version of PyMol is paid, we are still able to get a free copy from source forge.
+Although the latest version of PyMol is paid, we are still able to get a free copy from source forge.  
 1. Go on http://sourceforge.net/projects/pymol/files/Legacy/ and select the click on the last link that says `macpymol-0_99rc6.tar.gz`  
 2. Installation should be relatively straight-forward from here since it is similar to installing another Mac application, where you un-tar the file, and drag the .app file into Applications and run it.
 
