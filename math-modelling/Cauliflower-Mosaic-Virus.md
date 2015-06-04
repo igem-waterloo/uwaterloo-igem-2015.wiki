@@ -1,5 +1,5 @@
 *a few things to fix*
-* Citations in the last section -> put references in References at the end
+* Models should be moved to [this page](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly) -> also put formatted references in References at the end
 * No clarification of what "subdomain B" is related to mutations -> should clarify with genomic coordinates
 * Intracellular plant defences section not very organized
 
