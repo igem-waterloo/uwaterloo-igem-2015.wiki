@@ -1,5 +1,3 @@
-
-***
 # PyRosetta Install
 Adapted from: http://www.pyrosetta.org/dow and http://www.pyrosetta.org/documentation#TOC-Building-PyRosetta-from-source
 ## For Mac OSX (ran vanilla)
@@ -18,7 +16,7 @@ Adapted from: http://www.pyrosetta.org/dow and http://www.pyrosetta.org/document
 Unfortunately, for Mac users that use either homebrew, fink, or macports, PyRosetta must be built from source (i.e.: from actual Rosetta), since custom versions of python are used when one of the above are installed. If you don't know what fink, homebrew, fink, or macports is, you probably don't have it installed so use the instructions above.
 
 1. Obtain an academic Rosetta License [here](https://c4c.uwc4c.com/express_license_technologies/rosetta).
-2. Once you have a license and have been prompted to the download page, download only the latest source version of Rosetta. At the moment `Rosetta 2015.19 source` is it. 
+2. Once you have a license and have been prompted to the download page, download only the latest source version of Rosetta. At the moment Rosetta 2015.19 source is it. 
 3. After downloading the .tgz and un-tarring rosetta into the directory of your choice, go into the directory where rosetta is in and find `building.txt` located in the following path `main/source/src/python/bindings/` which contains specific instructions to build and deploy pyrosetta.
 
 # PyMol Install
