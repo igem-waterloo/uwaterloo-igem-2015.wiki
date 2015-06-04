@@ -14,6 +14,7 @@ PyRosetta is fairly simple to install on Windows, assuming Python is installed. 
 1. Open the ipython shell using the remaining shortcut. type:
 
      from rosetta import *
+
      rosetta.init()
 
 1. If you get a message ending with something like
