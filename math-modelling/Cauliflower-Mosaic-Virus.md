@@ -8,40 +8,31 @@ The CaMV genome ([NC_001497](http://www.ncbi.nlm.nih.gov/nuccore/9626938)) is 80
 
 Two mRNA transcripts are produced by CaMV: the 19S transcript, which encodes only the protein P6, and the 35S transcript, which contains the template for reproduction of the entire genome. P6 trans-activates the proteins P1-P5 on the 35S transcript, which have the following functions: P1, the movement protein; P2, the aphid transmission factor; P3, a virion-associated packaging protein; P4, the main caspid coating protein and P5, a polyprotein precursor of reverse transcriptase, proteinase and and ribonuclease (Khelifa et al. 2010, Yasaka et al. 2014).
 
-An unusual feature of the CaMV genome are the three single-stranded gaps in its genome. 
+An unusual feature of the CaMV genome are the three single-stranded gaps in its genome (**can we give more detail on this?**) 
 
 ### CaMV Life Cycle
 
-In nature, CaMV is spread through aphid transmission and usually targets Brassica crops such as cabbage, broccoli and cauliflower.  Each step in the CaMV life cycle is outlined below.
+In nature, CaMV is spread through aphid transmission and usually targets Brassica crops such as cabbage, broccoli and cauliflower.  Each step in the CaMV life cycle is outlined below, referencing Khelifa et al. 2010 and Yasaka et al. 2014:
 
+1. The virus enters the host cell via an aphid vector.
+2. The virion(s) is transported via NLS to to the nuclear pore and imported into the nucleus.
+3. DNA sequence discontinuities are repaired and the genome is formed into minichromosomes by the histones in the cell.
+4. These mini chromosomes are then translated by RNA Polymerase II (i.e. reverse transcription) into two RNA pieces, the 35S pregenomic RNA and the subgenomic 19S RNA.
+5. The 19S RNA piece is translated into the P6 protein. Once P6 proteins hit some density (**do we have a number on this?**), they condense into viroplasms (called a cytoplasmic viral factories) and transactivates the translation (i.e. TAV - translational transactivation) of all other viral proteins P1 through P5 from the 35S RNA.
+6. Among these, P5 replicates the genome by reverse transcription using 35S RNA as a template.  
+7. The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles the electron dense inclusion bodies, so new virus particles are created. 
 
-OR
+Said more formally by Khelifa et al. 2010:
 
+> Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995).
 
-In the process the following is done, the virus infects the cell and sends the viron genome into the nucleus of the cell which would get turned into mini chromosomes by the histones in the cell. These mini chromosomes would then get translated into its corresponding RNA pieces 35S and 19S namely by RNA Polymerase II. Once that is complete the 19S RNA piece is translated into the P6 protein in which once it hits some density, it would come together to create a cytoplasmic viral factory which would trans activate the 35S RNA piece to make P1 to P5 proteins. In this process, the virus genome is also created and put into the virus and the virus particle is created (Khelifa et al. 2010, Yasaka et al. 2014).  
-
-Emily’s note: The more formal version of the above paragraph is below, copied directly from the paper.  Not comfortable re-wording it (I like the way it’s worded already) so I’d probably make it a bulk quote.  It’s from Khelifa et al. 2010
-Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995). The progeny virions are sequestered mostly into the P6 inclusions that grow over time and form viral factories—the so-called electron dense inclusions (Khelifa et al. 2010).  In plant cells infected by CaMV, two different viral inclusion bodies emerge, the so-called electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB (Macia, 2009). 
-
-In short form:
-
-Aphid-mediated entry of the virus into host cell 
-The virion is transported (via NLS) to the nuclear pore
-Viral genome imported into the nucleus
-After repair of DNA sequence discontinuities and association of the genome with histones to form a minichromosome, the viral DNA is transcribed by cellular RNA polymerase II (reverse transcription) into the pregenomic 35S and subgenomic 19S RNA 
-Translation of the 19S RNA results in production of P6
-P6 condenses into electron-dense viroplasms, also called cytoplasmic virus factories, and transactivates the translation (i.e. TAV - translational transactivation) of all other viral proteins P1 through P5 from the 35S RNA
-Among these, P5 replicates the genome by reverse transcription using 35S RNA as a template.  
-The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles in the electron dense inclusion bodies
+>The progeny virions are sequestered mostly into the P6 inclusions that grow over time and form viral factories—the so-called electron dense inclusions (Khelifa et al. 2010).  In plant cells infected by CaMV, two different viral inclusion bodies emerge, the so-called electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB (Macia, 2009). 
 
 The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010).  P6 was first detected around 15 hours post infection (hpi) (Khelifa et al. 2010) thus steps 1-5 occur over ~15 hours and the remaining steps are ~6 hours.  Further cell-to-cell movement of virus particles is accomplished through tubules, targeting to the nucleus and aphid uptake.  
 
-
-
-
 ### Mutations and Viability
 
-P6 protein in CaMV  is responsible for suppressing the hypersensitive response, RNA silencing, and salicylic acid-response defence signalling. Several in-frame mutated versions of the CaMV virus were tested and their results follow: (first is control, non-mutated)
+P6 protein in CaMV is responsible for suppressing the hypersensitive response, RNA silencing, and salicylic acid-response defence signalling. Several in-frame mutated versions of the CaMV virus were tested by Laird et al. 2013 and their results follow: (first is control, non-mutated)
 
 CaMV - Symptoms appearing 13 days post-infection, stunting, leaf distortion at 28 days
 
@@ -50,17 +41,8 @@ CaMV-TAVD2 - mutation in subdomain 1b, no symptoms, no viral load could be detec
 CaMV-TAVD3 - mutation in subdomain 1b, no symtoms (mostly; occasional minor ones appeared near 28 day mark), near normal viral load detected (!)
 
 CaMV-TAVD6 - mutation in miniTAV domain, cannot replicate in turnip. No viral load detected.
-(Laird et al, 2013)
-
-The measured time for a full replication cycle in non-mutated CaMV is 21 hours. (Khelifa et al., 2010)
-
-Khelifa, Mounia.,Masse, Delphine., Blanc, Stephane., Drucker, Martin. (2010). Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts. Virology(Vol. 396, p. 238-245). DOI: 10.1016/j.virol.2009.09.032
-
-Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
 
 ### Intracellular Plant Defenses
-
-
 
 Simplified model for signal transduction in plant defense responses. (Yang et al. 1997)
 
@@ -70,13 +52,15 @@ Ion fluxes as well as oxygen bursts function intercellularly. Crosslinking of ce
 
 Defense gene expression is the activation of the specific response gene. Soon after the hypersensitive response is triggered, PR proteins begin to be synthesized in the entire plant.
 
-Secondary signals in arabidopsis include salicylic acid, ethylene, jasmonic acid and abscisic acid. (Adie, Bruce A. T. et al, 2007) Possibly also nitric oxide. These go on, in varying levels of importance (Laura note: there does not seem to be much agreement between papers about which ones are important or even contribute significantly - salicylic acid seems to be the most dependable?), to trigger hypersensitive response and systemic acquired response. (PR proteins being synthesized in entire plant)
+Secondary signals in arabidopsis include salicylic acid, ethylene, jasmonic acid and abscisic acid. (Adie et al., 2007) Possibly also nitric oxide. These go on, in varying levels of importance (Laura note: there does not seem to be much agreement between papers about which ones are important or even contribute significantly - salicylic acid seems to be the most dependable?), to trigger hypersensitive response and systemic acquired response. (PR proteins being synthesized in entire plant)
 
-The presentation in plants tends to be the formation of necrotic lesions at the site of pathogen entry due to hypersensitive response. When successful, the plant noticeably more resistant to lesion formation in the future. (Klessig et al, 2000)
+The presentation in plants tends to be the formation of necrotic lesions at the site of pathogen entry due to hypersensitive response. When successful, the plant noticeably more resistant to lesion formation in the future (Klessig et al., 2000).
 
-Block quote from Klessig et al that I will condense and re-write (goes into more detail on above, with specific compound types):
-One of the earliest responses activated after host plant recognition of an Avr protein or a non-host specific elicitor is the oxidative burst, in which levels of reactive oxygen species (ROS) rapidly increase (3,4). Other rapid responses include the cross-linking of cell wall proteins, the activation of protein kinases, and the increased expression of various plant protectant and defense genes (5, 6). Some of these genes encode peroxidases, glutathione S-transferases, proteinase inhibitors, and various biosynthetic enzymes, such as phenylalanine ammonia lyase (PAL). PAL is the first enzyme in the phenylpropanoid pathway, which is involved in the synthesis of low molecular weight, antimicrobial compounds known as phytoalexins.
-At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
+Block quote from Klessig et al to condense and re-write (goes into more detail on above, with specific compound types):
+
+> One of the earliest responses activated after host plant recognition of an Avr protein or a non-host specific elicitor is the oxidative burst, in which levels of reactive oxygen species (ROS) rapidly increase (3,4). Other rapid responses include the cross-linking of cell wall proteins, the activation of protein kinases, and the increased expression of various plant protectant and defense genes (5, 6). Some of these genes encode peroxidases, glutathione S-transferases, proteinase inhibitors, and various biosynthetic enzymes, such as phenylalanine ammonia lyase (PAL). PAL is the first enzyme in the phenylpropanoid pathway, which is involved in the synthesis of low molecular weight, antimicrobial compounds known as phytoalexins.
+
+> At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
 
 
 ### Relevant Models
@@ -105,7 +89,7 @@ Viruses in the same group as TuMV include Tobacco Mosaic Virus (TMV), Tomato Mos
 
 The second model we summarize is the Hepatitis B model of intracellular replication presented by Nakabayashi and Sasaki (2011). Hepatitis B is a Group VII (dsDNA-RT) virus similar to the virus we are targeting so we expect their model to be similar to our own.
 
-Credit to Wikipedia: http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png
+![Simplified diagram of the structure of hepatitis B virus (from Dr. G. Beards on [WikiMedia Commons](http://commons.wikimedia.org/wiki/File:HBV.png))]( http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png)
 
 The HepB core particle consists of the viral genome (partially double stranded DNA - pdsDNA) which is packaged alongside viral polymerase inside a nucleocapsid (made of “core” protein - see the green hexagon in the image above). The core particle is itself packaged inside a capsid made of surface protein (the thick blue circle in the image above).
 
@@ -128,6 +112,7 @@ The primary differences are that the dsDNA in HBV must be processed to produce c
 
 Adie, Bruce A.T. et al., (2007). *ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis*. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
 Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
+Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
 Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
 Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
 *The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
