@@ -12,16 +12,120 @@ An unusual feature of the CaMV genome are the three single-stranded gaps in its 
 
 ### CaMV Life Cycle
 
-In nature, CaMV is spread by aphids and mostly targets brassica crops such as cabbage, broccoli and cauliflower. 
+In nature, CaMV is spread through aphid transmission and usually targets Brassica crops such as cabbage, broccoli and cauliflower.  Each step in the CaMV life cycle is outlined below.
 
-*include image of replication cycle*
 
-In the process the following is done, the virus infects the cell and sends the viron genome into the nucleus of the cell which would get turned into mini chromosomes by the histones in the cell.  These mini chromosomes would then get translated into its corresponding RNA pieces 35S and 19S namely by RNA Polymerase II.  Once that is complete the 19S RNA piece is translated into the P6 protein in which once it hits some density, it would come together to create a cytoplasmic viral factory which would trans activate the 35S RNA piece to make P1 to P5 proteins.  In this process, the virus genome is also created and put into the virus and the virus particle is created(Khelifa et al. 2010, Yasaka et al. 2014).
+OR
 
-The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010). 
+
+In the process the following is done, the virus infects the cell and sends the viron genome into the nucleus of the cell which would get turned into mini chromosomes by the histones in the cell. These mini chromosomes would then get translated into its corresponding RNA pieces 35S and 19S namely by RNA Polymerase II. Once that is complete the 19S RNA piece is translated into the P6 protein in which once it hits some density, it would come together to create a cytoplasmic viral factory which would trans activate the 35S RNA piece to make P1 to P5 proteins. In this process, the virus genome is also created and put into the virus and the virus particle is created (Khelifa et al. 2010, Yasaka et al. 2014).  
+
+Emily’s note: The more formal version of the above paragraph is below, copied directly from the paper.  Not comfortable re-wording it (I like the way it’s worded already) so I’d probably make it a bulk quote.  It’s from Khelifa et al. 2010
+Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995). The progeny virions are sequestered mostly into the P6 inclusions that grow over time and form viral factories—the so-called electron dense inclusions (Khelifa et al. 2010).  In plant cells infected by CaMV, two different viral inclusion bodies emerge, the so-called electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB (Macia, 2009). 
+
+In short form:
+
+Aphid-mediated entry of the virus into host cell 
+The virion is transported (via NLS) to the nuclear pore
+Viral genome imported into the nucleus
+After repair of DNA sequence discontinuities and association of the genome with histones to form a minichromosome, the viral DNA is transcribed by cellular RNA polymerase II (reverse transcription) into the pregenomic 35S and subgenomic 19S RNA 
+Translation of the 19S RNA results in production of P6
+P6 condenses into electron-dense viroplasms, also called cytoplasmic virus factories, and transactivates the translation (i.e. TAV - translational transactivation) of all other viral proteins P1 through P5 from the 35S RNA
+Among these, P5 replicates the genome by reverse transcription using 35S RNA as a template.  
+The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles in the electron dense inclusion bodies
+
+The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010).  P6 was first detected around 15 hours post infection (hpi) (Khelifa et al. 2010) thus steps 1-5 occur over ~15 hours and the remaining steps are ~6 hours.  Further cell-to-cell movement of virus particles is accomplished through tubules, targeting to the nucleus and aphid uptake.  
 
 ### References
 
 Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245. 
 Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
 *The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
+
+
+### Mutations and Viability
+
+P6 protein in CaMV  is responsible for suppressing the hypersensitive response, RNA silencing, and salicylic acid-response defence signalling. Several in-frame mutated versions of the CaMV virus were tested and their results follow: (first is control, non-mutated)
+
+CaMV - Symptoms appearing 13 days post-infection, stunting, leaf distortion at 28 days
+CaMV-TAVD2 - mutation in subdomain 1b, no symptoms, no viral load could be detected
+CaMV-TAVD3 - mutation in subdomain 1b, no symtoms (mostly; occasional minor ones appeared near 28 day mark), near normal viral load detected (!)
+CaMV-TAVD6 - mutation in miniTAV domain, cannot replicate in turnip. No viral load detected.
+(Laird et al, 2013)
+
+The measured time for a full replication cycle in non-mutated CaMV is 21 hours. (Khelifa et al., 2010)
+
+Khelifa, Mounia.,Masse, Delphine., Blanc, Stephane., Drucker, Martin. (2010). Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts. Virology(Vol. 396, p. 238-245). DOI: 10.1016/j.virol.2009.09.032
+
+Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
+
+### Intracellular Plant Defenses
+
+
+
+Simplified model for signal transduction in plant defense responses. (Yang et al. 1997)
+
+Elicitors tend to be AVR/antivirulence proteins within viruses. 
+
+Ion fluxes as well as oxygen bursts function intercellularly. Crosslinking of cell wall proteins occurs as well - VS subgroup knows more?
+
+Defense gene expression is the activation of the specific response gene. Soon after the hypersensitive response is triggered, PR proteins begin to be synthesized in the entire plant.
+
+Secondary signals in arabidopsis include salicylic acid, ethylene, jasmonic acid and abscisic acid. (Adie, Bruce A. T. et al, 2007) Possibly also nitric oxide. These go on, in varying levels of importance (Laura note: there does not seem to be much agreement between papers about which ones are important or even contribute significantly - salicylic acid seems to be the most dependable?), to trigger hypersensitive response and systemic acquired response. (PR proteins being synthesized in entire plant)
+
+The presentation in plants tends to be the formation of necrotic lesions at the site of pathogen entry due to hypersensitive response. When successful, the plant noticeably more resistant to lesion formation in the future. (Klessig et al, 2000)
+
+Block quote from Klessig et al that I will condense and re-write (goes into more detail on above, with specific compounds):
+One of the earliest responses activated after host plant recognition of an Avr protein or a non-host specific elicitor is the oxidative burst, in which levels of reactive oxygen species (ROS) rapidly increase (3,4). Other rapid responses include the cross-linking of cell wall proteins, the activation of protein kinases, and the increased expression of various plant protectant and defense genes (5, 6). Some of these genes encode peroxidases, glutathione S-transferases, proteinase inhibitors, and various biosynthetic enzymes, such as phenylalanine ammonia lyase (PAL). PAL is the first enzyme in the phenylpropanoid pathway, which is involved in the synthesis of low molecular weight, antimicrobial compounds known as phytoalexins.
+At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
+
+
+Yang, Y., Shah, J., Klessig, D.F. (1997). Signal perception and transduction in plant defense responses. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
+
+Adie, Bruce A.T. et al., (2007). ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
+
+### Relevant Models
+
+Subsection: TuMV Model
+The Turnip Mosaic Virus (TuMV) is a positive-sense ssRNA virus. Sardanyes et al (2011) presented a basic model of TuMV genome amplification within a protoplast during an infection cycle. Since the TuMV uses host machinery to replicate its genome, the model they present only considers various copies of the genome and how they increase over time with no regard to available cellular resources. They do, however, account for the limited amount of viral genomes that may be present in the cell by assuming logistic growth.
+
+From this paper we learned there are two essential methods of ssRNA genome amplification: Geometric and Stamping Machine replication. In pure geometric replication, the genome is duplicated and both the original and the newly-produced strand may be used as a template for further replication. Since TuMV lacks proofreading ability this leads to compounding errors in replication which may decrease viral fitness. In pure stamping machine replication, there are only a few original copies of genome which are used as templates to produce new copies. The new copies are not used to produce further copies in order to prevent errors from accumulating. In reality most viruses (including CaMV) use some combination of both types of replication. This allows for both rapid amplification (from geometric replication) and errors to be minimized (from stamping machine).
+
+Specifically for TuMV, there are two different types of RNA strands that may encode the genome. These are the positive-sense and negative-sense RNA strands, which are complementary to one another. Ultimately it’s the positive-sense RNA which is packaged and infects cells, but negative-sense RNA is essential to amplification. The initial (+) sense strand is transcribed to produce a (-) sense strand which may itself be transcribed to form new (+) sense strands.
+
+The model presented by Sardanyes et al initially considers three state variables: one is the concentration of negative-sense RNA and the other two are concentrations of positive-sense RNA separated by how the strands are synthesized. In order to simulate the initial infection by a few copies of the viral genome, the authors put the positive-sense RNA under the inducible 35S promoter from CaMV. This “initial” RNA is denoted by p_35S to indicate it’s origin and replication of the genomes directly from these copies is analogous of stamping machine replication (a few original copies used to produced many more). The negative-sense RNA is denoted by m. The concentration of positive-sense RNA synthesized from complementary negative-sense strands are denoted by p_repl and is analogous to geometric amplification.
+
+They make the assumption that amplification is limited to logistic growth and get the system:
+
+[	Eq’ns (1)-(4) in the paper	]
+
+They perform further analysis on this first system, but it is fairly involved and mostly irrelevant to our system.
+
+What we have learned from this model is that genome amplification is a combination of geometric and stamping machine replication. In our case it’s been confirmed that the newly-synthesized CaMV genomes may re-enter the plant nucleus and be used as templates, but most copies of 35S RNA are transcribed from a few initial templates. We also learned that it’s critical to track both the coding dsDNA as well as the complimentary 35S pregenomic RNA since they will be used to produce one another. The experimental methods may be useful for our lab team to help us determine parameter values for our model. Since the authors used the CaMV 35S promoter they already measured the transcription rate of 35S RNA. Finally, the authors later analysis may prove useful to us when trying to understand how mutation of our target sequence may alter effectiveness of our silencing system.
+
+Viruses in the same group as TuMV include Tobacco Mosaic Virus (TMV), Tomato Mosaic Virus (ToMV), SARS-CoV, Rhinovirus, and lots of other famous human diseases. However, it is not too closely related to the CaMV so we will need to look into more closely related viruses as well.
+
+Subsection: HBV Model
+
+The second model we summarize is the Hepatitis B model of intracellular replication presented by Nakabayashi and Sasaki (2011). Hepatitis B is a Group VII (dsDNA-RT) virus similar to the virus we are targeting so we expect their model to be similar to our own.
+
+
+Credit to Wikipedia: http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png
+
+The HepB core particle consists of the viral genome (partially double stranded DNA - pdsDNA) which is packaged alongside viral polymerase inside a nucleocapsid (made of “core” protein - see the green hexagon in the image above). The core particle is itself packaged inside a capsid made of surface protein (the thick blue circle in the image above).
+
+Upon infection, the viral polymerase fills gaps in the pdsDNA to form cccDNA (complete closed circular DNA). The cccDNA is then transcribed to produce 3.5kb pregenomic RNA as well as 2.4kb mRNA. The 3.5kb RNA is translated to make more viral polymerase and core protein. In order to make more core particles, the viral polymerase binds to the 3.5kb RNA to form a pregenome-polymerase complex. This complex is then coated by core protein and the pregenome is reverse transcribed to form a new core particle. The 2.4kb mRNA produces surface protein which then envelopes the core particle to make a complete viral particle.
+
+This model is written as a system of ODEs:
+[	eq’n (1) from Nakabayashi	]
+
+Where x = [ core particle ], y = [ cccDNA ], R_g = [ 3.5kb RNA ], c = [ core protein ], p = [ polymerase ], z = [ pregenome-polymerase complex ], R_s = [ 2.4kb mRNA ], s = [ surface protein ], and v = [ virion ].
+
+The viral assembly dynamics are remarkably similar to CaMV assembly! They are similar in that they both have a dsDNA genome which is transcribed to pregenomic RNA (3.5kb RNA vs 35S RNA) and separate mRNA molecules produced (2.4kb mRNA vs 19S RNA) to aid in assembly. They both code for reverse transcriptase (viral polymerase vs P5) and surface protein which are used to produce new dsDNA and package particles respectively.
+
+The primary differences are that the dsDNA in HBV must be processed to produce cccDNA, HBV has a core particle, and P6 is used as an activator of the other genes in CaMV. However, these differences may easily be accounted for to produce a model similar to Nakabayashi and Sasaki’s HepB model.
+
+Subsection: Summary of Relevant Models
+
+** Table comparing all similar models **
+
