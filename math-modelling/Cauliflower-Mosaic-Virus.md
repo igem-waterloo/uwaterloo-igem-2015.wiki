@@ -1,3 +1,8 @@
+*a few things to fix*
+* Citations in the last section -> put references in References at the end
+* No clarification of what "subdomain B" is related to mutations -> should clarify with genomic coordinates
+* Intracellular plant defences section not very organized
+
 Cauliflower Mosaic Virus (CaMV) was chosen as the proof-of-concept for our plant immune system because it infects *A. thaliana* and has a double-stranded genome for much of its life cycle. The dsDNA genome is needed since Cas9 has only been demonstrated *in vivo* with double-stranded PAM sites (though [PAMmers](http://www.nature.com/nature/journal/v516/n7530/abs/nature13769.html) may change this soon).
 
 ### CaMV Genome
