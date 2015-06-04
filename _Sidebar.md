@@ -8,7 +8,8 @@
 [Cauliflower Mosaic Virus Genome & Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)  
-[PyMOL/PyRosetta for Windows Setup](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)
+[PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)
+[PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)
 
 **Teamwide Documentation**
 
