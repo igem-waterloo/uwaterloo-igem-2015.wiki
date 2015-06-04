@@ -1,9 +1,9 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
-**Lab & Design Documentation**
+**Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
 
-**Math Modelling**
+**Math Modelling**  
 [Cauliflower Mosaic Virus Genome & Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
 [Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Mathematical-Modeling----Viral-Spread)  
@@ -12,12 +12,12 @@
 **Bioinformatics**  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)  
 [PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)  
-[PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)
+[PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)  
 [PyMOL/PyRosetta for Mac](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Mac)  
 [3D Modelling Resources](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/3D-Modelling-Resources)  
 [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)
 
-**Teamwide Documentation**
+**Teamwide Documentation**  
 [Outreach](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)  
 [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)  
 [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
