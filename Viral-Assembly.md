@@ -1,4 +1,8 @@
-## Introduction
+*to fix*
+* References section needed
+* Less wall of text, more bullets/bolding, etc.
+
+## Model Concept
 
 We want a full network for assembly. Players include ungapped DNA, regular DNA, 35s transcript, 19s transcript, mutated DNA and transcripts (later on), P1 to P6. Need to describe how these all interact to lead to viable viral capsids.
 
