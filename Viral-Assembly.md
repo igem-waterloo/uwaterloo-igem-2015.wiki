@@ -36,9 +36,7 @@ Viruses in the same group as TuMV include Tobacco Mosaic Virus (TMV), Tomato Mos
 
 The second model we summarize is the Hepatitis B model of intracellular replication presented by Nakabayashi and Sasaki (2011). Hepatitis B is a Group VII (dsDNA-RT) virus similar to the virus we are targeting so we expect their model to be similar to our own.
 
-![Super cool diagram of HepB virus structure](http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png)
-
-Credit to Wikipedia: http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png
+![Simplified diagram of the structure of hepatitis B virus (from Dr. G. Beards on [WikiMedia Commons](http://commons.wikimedia.org/wiki/File:HBV.png))]( http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png)
 
 The HepB core particle consists of the viral genome (partially double stranded DNA - pdsDNA) which is packaged alongside viral polymerase inside a nucleocapsid (made of “core” protein - see the green hexagon in the image above). The core particle is itself packaged inside a capsid made of surface protein (the thick blue circle in the image above).
 
