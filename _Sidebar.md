@@ -10,9 +10,9 @@
 
 **Bioinformatics**  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)  
-[PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)
+[PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)  
 [PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)
-[PyMOL/PyRosetta for Mac](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Mac)
+[PyMOL/PyRosetta for Mac](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Mac)  
 [3D Modelling Resources](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/3D-Modelling-Resources)  
 [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)
 
