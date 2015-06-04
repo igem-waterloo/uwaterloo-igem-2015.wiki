@@ -13,12 +13,12 @@ PyRosetta is fairly simple to install on Windows, assuming Python is installed. 
 1. Two shortcut should appear on the desktop, one for "iPython PyRosetta shell" and on for "PyMOL PyRosetta Link". Delete the second one, as that link method is not the one we'll be using.
 1. Open the ipython shell using the remaining shortcut. type:
 
-    from rosetta import *  
-    rosetta.init()  
+    `from rosetta import *`  
+    `rosetta.init()`  
 
 1. If you get a message ending with something like the following, you've successfully installed PyRosetta.
 
-     core.init.random: RandomGenerator:init: Normal mode, seed=-1088387864 RG_type=mt19937
+     `core.init.random: RandomGenerator:init: Normal mode, seed=-1088387864 RG_type=mt19937`  
 
 # PyMOL
 
@@ -31,9 +31,8 @@ Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyM
      * numpy-1.9.2+mkl-cp27-none-win_amd64.whl
      * Pmw-2.0.0-py2-none-any.whl 
 1. Move the files to the folder you created
-1. Start a command prompt, and move to the directory you saved the files in:
-
-     cd C:\PyMOL_Install
+1. Start a command prompt, and move to the directory you saved the files in:  
+     `cd C:\PyMOL_Install`  
 1. Assuming you added python to you path earlier, run the command:
 
      python -m pip install --no-index --find-link="%CD%" --pre pymol_launcher-1.0-cp27-none-win_amd64.whl
