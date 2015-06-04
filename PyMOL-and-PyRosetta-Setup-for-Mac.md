@@ -6,7 +6,7 @@ Adapted from: http://www.pyrosetta.org/dow and http://www.pyrosetta.org/document
 3. Create a new directory (new folder) in the space you'd like it installed in (I would personally recommend creating a workspace directory and then un-tarring the pyrosetta.tar.bz2 in workspace, so the path to the .tar.bz2 file would be **users/'YOURUSERNAME'/workspace/PyRosetta.monolith.mac.release-55.tar.bz2**
 4. In the terminal type in **tar -vjxf PyRosetta-monolith.mac.release-55.tar.bz2** to un-tar the file, or alternatively just click on it to decompress it (only perform one of these).
 5. Since Mac already comes with Python 2.7, python does not have to be installed. Open a terminal window and paste in **cd ~/workspace/PyRosetta.monolith.mac.release-55** to get inside to the PyRosetta directory.
-6. Once you're in the directory, start python by typing "**python**" in the terminal, and import the PyRosetta library with the following commands **import rosetta** then **rosetta.init()** following that.
+6. Once you're in the directory, start python by typing **python** in the terminal, and import the PyRosetta library with the following commands **import rosetta** then **rosetta.init()** following that.
 7. If no errors or complaints have been made by your machine, congratulations, you have just installed a notoriously difficult software!
 
 **NOTE**:At the moment, we are using the monolith.mac.release-55 release, so if this happens to change, update it accordingly in the instructions above.
@@ -27,6 +27,6 @@ Although the latest version of PyMol is paid, we are still able to get a free co
 **NOTE:** for mac users with the homebrew package manager installed, there is a way to install it using brew. Please click on this [link](http://www.pymolwiki.org/index.php/MAC_Install#Installing_PyMOL_with_Homebrew) for further instructions.
 
 # Additional Resources
-http://www.pyrosetta.org/faq
-https://www.rosettacommons.org
+http://www.pyrosetta.org/faq  
+https://www.rosettacommons.org  
 http://pymol.org/
