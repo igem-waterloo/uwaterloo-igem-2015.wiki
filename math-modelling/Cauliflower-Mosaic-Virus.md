@@ -36,11 +36,7 @@ The newly transcribed viral DNA is encapsidated, resulting in generation of viru
 
 The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010).  P6 was first detected around 15 hours post infection (hpi) (Khelifa et al. 2010) thus steps 1-5 occur over ~15 hours and the remaining steps are ~6 hours.  Further cell-to-cell movement of virus particles is accomplished through tubules, targeting to the nucleus and aphid uptake.  
 
-### References
 
-Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245. 
-Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
-*The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
 
 
 ### Mutations and Viability
@@ -83,13 +79,10 @@ One of the earliest responses activated after host plant recognition of an Avr p
 At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
 
 
-Yang, Y., Shah, J., Klessig, D.F. (1997). Signal perception and transduction in plant defense responses. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
-
-Adie, Bruce A.T. et al., (2007). ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
-
 ### Relevant Models
 
-Subsection: TuMV Model
+#### TuMV Model
+
 The Turnip Mosaic Virus (TuMV) is a positive-sense ssRNA virus. Sardanyes et al (2011) presented a basic model of TuMV genome amplification within a protoplast during an infection cycle. Since the TuMV uses host machinery to replicate its genome, the model they present only considers various copies of the genome and how they increase over time with no regard to available cellular resources. They do, however, account for the limited amount of viral genomes that may be present in the cell by assuming logistic growth.
 
 From this paper we learned there are two essential methods of ssRNA genome amplification: Geometric and Stamping Machine replication. In pure geometric replication, the genome is duplicated and both the original and the newly-produced strand may be used as a template for further replication. Since TuMV lacks proofreading ability this leads to compounding errors in replication which may decrease viral fitness. In pure stamping machine replication, there are only a few original copies of genome which are used as templates to produce new copies. The new copies are not used to produce further copies in order to prevent errors from accumulating. In reality most viruses (including CaMV) use some combination of both types of replication. This allows for both rapid amplification (from geometric replication) and errors to be minimized (from stamping machine).
@@ -108,10 +101,9 @@ What we have learned from this model is that genome amplification is a combinati
 
 Viruses in the same group as TuMV include Tobacco Mosaic Virus (TMV), Tomato Mosaic Virus (ToMV), SARS-CoV, Rhinovirus, and lots of other famous human diseases. However, it is not too closely related to the CaMV so we will need to look into more closely related viruses as well.
 
-Subsection: HBV Model
+#### HBV Model
 
 The second model we summarize is the Hepatitis B model of intracellular replication presented by Nakabayashi and Sasaki (2011). Hepatitis B is a Group VII (dsDNA-RT) virus similar to the virus we are targeting so we expect their model to be similar to our own.
-
 
 Credit to Wikipedia: http://upload.wikimedia.org/wikipedia/commons/7/78/HBV.png
 
@@ -128,7 +120,14 @@ The viral assembly dynamics are remarkably similar to CaMV assembly! They are si
 
 The primary differences are that the dsDNA in HBV must be processed to produce cccDNA, HBV has a core particle, and P6 is used as an activator of the other genes in CaMV. However, these differences may easily be accounted for to produce a model similar to Nakabayashi and Sasaki’s HepB model.
 
-Subsection: Summary of Relevant Models
+#### Subsection: Summary of Relevant Models
 
-** Table comparing all similar models **
+**Table comparing all similar models**
 
+### References
+
+Adie, Bruce A.T. et al., (2007). *ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis*. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
+Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
+Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
+Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
+*The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
