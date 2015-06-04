@@ -8,5 +8,8 @@ This will install the version of PyMOL which is hosted on Ubuntu's package direc
 
 ## Install PyRosetta
 1. Installing IPython first is useful to do as it allows much easier interaction with PyRosetta: `sudo apt-get install ipython`
-2. Download the latest release.namespace for Ubuntu from [here](http://www.pyrosetta.org/dow).
-3. instructions to come....
+2. Download the latest release.namespace build for Ubuntu from [here](http://www.pyrosetta.org/dow).
+3. Place the file where you want to use (note: somewhere convenient to access, since you will be running files from this folder each time to use PyRosetta/PyRosetta+PyMOL).
+4. In terminal, navigate to the folder and use `tar -vjxf PyRosetta-<version>.tar.bz2` to extract it.
+5. Run the script which sets up your environment by typing `source SetPyRosettaEnvironment.sh` while in the PyRosetta folder. This must be done each time you want to use Rosetta.
+6. Open IPython (`ipython`) and try running PyRosetta to see that it set up properly (`import rosetta`, then `rosetta.init()`).
