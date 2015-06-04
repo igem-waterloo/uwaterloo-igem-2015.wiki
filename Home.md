@@ -8,7 +8,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 * [Cauliflower Mosaic Virus (CaMV) Genome and Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)
 * [Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)
-* [Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Mathematical-Modeling----Viral-Spread)  
+* [Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)  
 * [CRISPR/Cas9 Model Background](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Biology-Background)
 
 ## Bioinformatics Documentation
