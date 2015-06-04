@@ -4,11 +4,10 @@
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
 
 **Math Modelling**
-
-[CRISPR/Cas9 Model Background](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Biology-Background)
 [Cauliflower Mosaic Virus Genome & Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
 [Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Mathematical-Modeling----Viral-Spread)  
+[CRISPR/Cas9 Model Background](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Biology-Background)
 
 **Bioinformatics**  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)  
@@ -19,7 +18,6 @@
 [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)
 
 **Teamwide Documentation**
-
 [Outreach](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)  
 [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)  
 [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
