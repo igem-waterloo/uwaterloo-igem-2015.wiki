@@ -51,4 +51,29 @@ The viral assembly dynamics are remarkably similar to CaMV assembly! They are si
 
 The primary differences are that the dsDNA in HBV must be processed to produce cccDNA, HBV has a core particle, and P6 is used as an activator of the other genes in CaMV. However, these differences may easily be accounted for to produce a model similar to Nakabayashi and Sasaki’s HepB model.
 
+#### Summary of Relevant Models
+
+I might put a table here to summarize them.
+Also summarize everything we've learned about intracellular viral assembly modelling.
+
+### A First Attempt at Modelling CaMV Assembly
+
+We first attempt a simple ODE model to describe viral assembly.
+
+#### Determining State Variables
+
+From the CaMV Life Cycle page, we conclude there are 10 state variables to consider: the concentration of dsDNA, the concentration of 35S RNA, the concentration of 19S RNA, the concentration of virions, and the concentrations of each of the six viral proteins.
+
+We denote each as follows:
+* x = [ dsDNA ]
+* y = [ 35S RNA ]
+* z = [ 19S RNA ]
+* P1 = [ Protein 1 ]
+* P2 = [ Protein 2 ]
+* P3 = [ Protein 3 ]
+* P4 = [ Protein 4 ]
+* P5 = [ Protein 5 ]
+* P6 = [ Protein 6 ]
+* v = [ virion ]
+
 ### References
