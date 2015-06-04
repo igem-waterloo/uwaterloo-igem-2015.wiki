@@ -15,6 +15,7 @@ PyRosetta is fairly simple to install on Windows, assuming Python is installed. 
 
      from rosetta import *
      rosetta.init()
+
 1. If you get a message ending with something like
 
      core.init.random: RandomGenerator:init: Normal mode, seed=-1088387864 RG_type=mt19937
