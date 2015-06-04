@@ -1,3 +1,8 @@
+*to fix*
+* Fill in first section
+* Where is your references section?
+* Possibly combine proposed model overview with previous sections
+
 ### Using CRISPR to target viruses = creates indels
 
 * HepB Paper, Dong et al., Seeger & Sohn
