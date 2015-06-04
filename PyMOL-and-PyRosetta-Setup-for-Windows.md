@@ -1,4 +1,4 @@
-PyRosetta
+# PyRosetta
 Adapted from https://drive.google.com/viewerng/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxweXJvc2V0dGF8Z3g6NjA4OWZhYjZlN2YyOWZiNQ
 
 PyRosetta is fairly simple to install on Windows, assuming Python is installed. However, it does take large amounts of RAM (you'll need a computer with >4GB), so you may need to use the Linux version for older computers.
@@ -17,13 +17,11 @@ PyRosetta is fairly simple to install on Windows, assuming Python is installed. 
 
      rosetta.init()
 
-1. If you get a message ending with something like
+1. If you get a message ending with something like the following, you've successfully installed PyRosetta.
 
      core.init.random: RandomGenerator:init: Normal mode, seed=-1088387864 RG_type=mt19937
 
-You've successfully installed PyRosetta.
-
-PyMOL
+# PyMOL
 
 Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyMOL
 
@@ -41,3 +39,22 @@ Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyM
 
      python -m pip install --no-index --find-link="%CD%" --pre pymol_launcher-1.0-cp27-none-win_amd64.whl
 1. If there are no errors, you should be able start PyMOL using C:\Python27\PyMOL.exe
+1. Create a shortcut on your desktop to make starting PyMOL easier. 
+
+# Linking PyMOL and PyRosetta
+Adapted from http://www.pyrosetta.org/pymol_mover-tutorial
+
+1. Start PyMOL
+1. In the command line (upper window), type 
+
+     run C:\Program Files\PyRosetta\PyMOLPyRosettaServer.py
+
+1. You should see a message just above saying:
+
+     PyMOL <---> PyRosetta link started!
+
+     at 127.0.0.1 port 65000
+
+If it doesn't work, check if PyRosetta installed to the above path (which it should have if you followed the instructions on this page). If the path is different, modify the run command to match.
+1. Go to the 'File' menu and select  'Edit pymolrc'
+1. Add the same run command to the file, then save it. This will start the PyRosetta link automatically every time you run PyMOL.
