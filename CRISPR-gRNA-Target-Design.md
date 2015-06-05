@@ -20,7 +20,7 @@ This design lets us examine whether large deletions may be created by flanking a
 
 Perhaps NHEJ is insufficiently error-prone to eliminate the viruses at the pace we need or that non-destructive mutations introduced by NHEJ will change the DNA sequence enough to prevent prevent Cas9 from recognizing the site for a second attempt . In these cases, suppression of the 35S or 19S promoter using dCas9 might do more to prevent virulence that cleavage using Cas9. 
 
-### gRNA Selection Criteria
+## gRNA Selection Criteria
 
 To select the gRNA targets, we ran the [CaMV genomic sequence](http://www.ncbi.nlm.nih.gov/nuccore/9626938) through the [Benchling](http://benchling.com) CRISPR design tool, identifying 682 possible targets in the CaMV with NGG pam sites. To narrow down the list of targets, we considered four factors: genome position, conservation, off-targeting and efficiency.
 
