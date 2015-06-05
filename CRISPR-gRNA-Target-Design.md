@@ -34,24 +34,23 @@ We want to target areas of the genome that are functionally important and assume
 
 #### Off-Targeting
 
-Since we want to provide extra protection for *Arabidopsis* plants against invading viruses, a major design priority was to avoid cutting apart the *Arabidopsis* genome by accident. The scoring algorithm 
+Since we want to provide extra protection for *Arabidopsis* plants against invading viruses, a major design priority was to avoid cutting apart the *Arabidopsis* genome by accident. All the gRNA candidates were given off-target scores according to the algorithm employed by [the MIT CRISPR design tool](http://crispr.mit.edu/about) (though as implemented by Benchling). Screenings by Hsu et al. (2013) showed that each position in the gRNA contributes differently to binding efficiency and this is accounted for in the off-target score.
 
 Many regions of the *Arabidopsis* genome are non-coding, so we also ran a BLAST result of all the off-target matches identified by Benchling. For example, we considered an off-target match in a tDNA insertion site or a putative protein to be less important than one related to a known mRNA or protein.
 
 #### Efficiency
 
-Someone needs to read the Doench paper though and write this section.
-Created 4 designs after learning about NHEJ:
+Benchling, the tool used to find candidate gRNA targets, also includes an efficiency score for how well the gRNA is expected to knock out the target. This score comes from Doench et al. (2014). Doench described the algorithm as follows on the [Addgene blog](http://blog.addgene.org/crispr-cas9-tips-for-optimizing-sgrna-activity):
+
+> We examined sequence features that enhance on-target activity of sgRNAs by creating all possible sgRNAs for a panel of genes and assessing, by flow cytometry, which sequences led to complete protein knockout. By examining the nucleotide features of the most-active sgRNAs from a set of 1,841 sgRNAs, we derived scoring rules.
 
 #### Non-overlapping
 
-Matters for Cas9 (mutations kill both) and dCas9 (overlaps/interference)
+In several designs we were interested in using multiple gRNAs to target the same area (for example, for design II we chose four targets within P6). However, we didn't want to have any overlaps in our target sequence, since that would make our system less robust in the face of random mutations in a particular CaMV genome and would potentially cause interference between (d)Cas9 proteins vying to bind the same region. For this reason, only the single best gRNA in a region with many PAM sites could be chosen. 
 
 ## Protocol
 
-To include: links to data along with steps followed (reproducibility!)
-
-## Protocol followed to generate gRNA sequences
+The specific steps we followed to generate our gRNA sequences were as follows:
 
 1. Downloaded all genome sequences in the *Caulimovrius* genus from NCBI (includes CaMV).
    These sequences are in the file [**caulimovirus_sequence.fasta**](https://github.com/igem-waterloo/uwaterloo-igem-2015/tree/master/gRNA_target_design).
@@ -61,34 +60,29 @@ To include: links to data along with steps followed (reproducibility!)
    across all *Caulimovirus*. Note that we also tested alignments in the entire
    *Caulimoviridae* family, but the sequence homology was so low that there were very few continuous
    conserved regions.
-4. Uploaded the masked sequences for CaMV to Benchling, which removed all gaps:
+4. Copied the masked sequence for CaMV to Benchling, which removed all gaps (represented as dashes)
+   automatically. The masked sequence can been seen at this
    [read-only link](https://benchling.com/s/If62yXXo/edit).
-5. Ran Benchling CRISPR design, using parameters:
-      * entire masked sequence set from selection
-      * *A. thaliania* genome
-      * Wild-Type Cas9 NGG PAM
-      * 20 bp guide length
-      * Genome region None
+5. We then created a CRISPR design on both the masked genome sequence from Guidance and unmasked CaMV genome, 
+   which was imported into Benchling using its NCBI Accession Number
+   ([NC_001497](http://www.ncbi.nlm.nih.gov/nuccore/9626938)). The CRISPR design was run using the following
+   parameters:
+      * Start: 0, End: 8024 (entire genome)
+      * PAM: NGG
+      * Guide length: 20 nt
+      * Design type: single guide
+      * Genome for off-targets: TAIR10 (*A. thaliania*)
+      * Genome region to exclude for off-targets: none
+6. Benchling identified **682** targets in the unmasked genome and **275* in the masked genome. These targets 
+   were exported to Excel using Benchling's export tool. Some gRNAs identified in the masked genome contained 
+   'N' nucleotides (i.e. were flanked by a PAM site but were partially masked) so there were only *235* true
+   gRNA candidates in the masked genome. Note that Benchling has updated their algorithms since our design was
+   carried out so that such partly-masked candidates are not assigned scores.
 
-At this point there are **275** possible targets. Looking at the function of the various genes in the CaMV
-genome, we decided that we were only interested in targets within *gp2*,*gp4*,*gp6* or *gp7*. We are
-not interested in *gp1* because no function has been identified for it, not interested in *gp3* because it
-related to interactions with Aphid vectors and finally not interested in *gp5* because there are a number
-of isomorphisms that make it effortful to reliably target.
-
-After removing PAMs that were partially or wholly masked in the conversation sequence (i.e. that contained
-'N' values) and keeping only PAMs within the genes of interest, we were left with **196** possible
-gRNA targets.
-
-6. Kept sequences with efficiency score > 0.6 (calculated by [Benchling](https://benchling.com/) based on
-   [Hsu et al.](http://crispr.mit.edu/about)) specificity score > 0.98 (calculated by
-   Benchling based on [Doench et al.](http://www.nature.com/nbt/journal/v32/n12/abs/nbt.3026.html)).
-7. Exported as primers and sanity-checked against positions in CaMV genome.
-
-
-
+At this point, Designs I-IV involved somewhat different criteria.
 
 ### References
+
 1. J.G. Doench, E. Hartenian, D.B. Graham, Z. Tothova, M. Hegde, I. Smith et al. (2014). *Rational design of
    highly active gRNAs for CRISPR-Cas9–mediated gene inactivation*. Nature Biotechnology, 32, 1262–1267. 
    doi:10.1038/nbt.3026
