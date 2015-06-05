@@ -14,7 +14,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 ## Bioinformatics Documentation
 
-* [Designing sgRNA Targets to knock out CaMV](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-sgRNA-Target-Design)
+* [Designing gRNA Targets to knock out CaMV](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-gRNA-Target-Design)
 * [PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)
 * [PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)
 * [PyMOL/PyRosetta for Mac](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Mac)
