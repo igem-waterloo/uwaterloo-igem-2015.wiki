@@ -85,20 +85,23 @@ The gRNA candidates from Benchling may be found in this [link to spreadsheet onc
 
 For every gene accession number provided, we used [NCBI Nucleotide](http://www.ncbi.nlm.nih.gov/nuccore) to see which off-targets were most important since, as we mentioned before, off-targets in e.g. tDNA insertion sites are less concerning than off-targets in genes. We didn't want to go through this searching for all 682 gRNA, so we subset them based on the criteria of Designs I-IV before looking up the off-target scores:
 
-* Design I: To induce early frameshift mutations, the masked candidate gRNA targets were subset to start
+* **Design I**: To induce early frameshift mutations, the masked candidate gRNA targets were subset to start
   coordinates within the first 40% of the genes, i.e. nt 364-757 (P1), nt 1830-1985 (P2), nt 3633-4440 (P5),
   and nt 5756-6380 (P6). No targets in this range we found for P3 in the conservation-masked genome, so gRNA
   targets from the unmasked sequence were selected. Five top candidates were identified for each gene based
   on their position and (mostly) their off-target score. One gRNA for each gene was then selected based on BLAST
   results.
-* Design II: Four sets of 5 gRNA candidates were chosen for further inspection: the 5 P6 gRNA from Design I,
+* **Design II**: Four sets of 5 gRNA candidates were chosen for further inspection: the 5 P6 gRNA from Design I,
   gRNA near the beginning of P6 found in the unmasked genome, gRNA in the middle of P6 and gRNA near the end.
   One from each set was selected based on BLAST results.
-* Design III: The noncoding region stretches from nt 7339-7366. Four gRNA near the beginning and five gRNA near
-  the end of the region were found in the unmasked genome (none were found in that region in the masked genome,
-  which is perhaps unsurprising as a non-coding region is less likely to be conserved). Two gRNA were chosen 
-  near the beginning and two near the end based on BLAST results.
-* Design IV:
+* **Design III**: The noncoding region stretches from nt 7339-7366. Four gRNA near the beginning and five gRNA
+  near the end of the region were found in the unmasked genome (none were found in that region in the masked
+  genome, which is perhaps unsurprising as a non-coding region is less likely to be conserved). Two gRNA were
+  chosen near the beginning and two near the end based on BLAST results.
+* **Design IV**: For this design, we wanted to stop expression of the two mRNA transcripts. However, we were
+  using the CaMV 35S promoter elsewhere in our design, so we couldn't target it directly. Instead, we looked at
+  the first 100 nucleotides of each transcript (i.e. as close to the promoter as possible) and chose a few
+  candidates to BLAST, eventually choosing one gRNA target for each transcript.
 
 The top sets of candidates for each design can be found in [link to spreadsheet once in github](#) and the chosen gRNA are highlighted in green.
 
