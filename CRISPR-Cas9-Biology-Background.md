@@ -8,6 +8,13 @@
 * HepB Paper, Dong et al., Seeger & Sohn
 * Paper demonstrating that messing w/ P6 can slow viral spread (Love et al.)
 
+Quoting from Addgene's [CRISPR: A Practical Guide](https://www.addgene.org/CRISPR/guide/):
+
+>The Cas9 nuclease has two functional domains: RuvC and HNH, each cutting a different DNA strand. When both of these domains are active, the Cas9 causes double strand breaks (DSBs) in the genomic DNA. In the absence of a suitable repair template, the DSB is repaired by the Non-Homologous End Joining (NHEJ) DNA repair pathway. During NHEJ repair, InDels (insertions/deletions) may occur as a small number of nucleotides are either inserted or deleted at random at the DSB site. InDels alter the Open Reading Frame (ORF) of the target gene, which may significantly change the amino acid sequence downstream of the DSB. Additionally, InDels could also introduce a premature stop codon either by creating one at the DSB or by shifting the reading frame to create one downstream of the DSB. Any of these outcomes of the NHEJ repair pathway can be leveraged by scientists to disrupt their target gene. It is important to note that the InDels induced by NHEJ will be random, so the type and extent of gene disruption will need to be determined experimentally. 
+
+>In order to maximize the effect of gene disruption, target sequences should be chosen near the N-terminus of the coding region of the gene of interest (Learn more about Designing gRNAs). Typically, the target sequence is selected to introduce a DSB within the first or second exon of the gene. It is important not to design targets to introns (non-coding regions), as repair of the DSB in that region will not disrupt the target gene. The changes introduced by this use of the CRISPR system are permanent to the genomic DNA of the organism. 
+
+
 ### NHEJ Models / why NHEJ is source of 
 
 Non Homologous End Joining (NHEJ) is the process of repairing double stranded breaks in the DNA without the presence of a homologous chromosome. This mechanism exists in both prokaryotes and eukaryotes however the proteins involved are different. Multicellular eukaryotes (not yeast) involve the proteins: Ku70/80, Pol &#956;/&#955;, Artemis:DNA-PKcs, PNK and XRCC4 (Lieber, 2010).
