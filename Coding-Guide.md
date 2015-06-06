@@ -13,7 +13,7 @@ Some quick tips:
 * use all lowercase and underscores for variable names and function names
 * use asserts to make sure your code behaves properly
 * include a test directory for new modules, or update the test directory if you're adding to a module
-* document you're code!
+* document your code!
 
 Function documentation should include a one-line message and input/output descriptions for all major functions. Example:
 ```
