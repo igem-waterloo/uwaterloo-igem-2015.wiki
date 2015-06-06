@@ -1,5 +1,8 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
+**General**  
+[Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)
+
 **Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
 [sgRNA Scaffold Redesign](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Scaffold-Redesign)
