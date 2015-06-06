@@ -1,13 +1,12 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
-**General**  
-[Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)
 
 **Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
 [sgRNA Scaffold Redesign](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Scaffold-Redesign)
 
 **Math Modelling**  
+[Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
 [Cauliflower Mosaic Virus (CaMV)](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [CaMV Spread within Arabidopsis](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Spread-within-Arabidopsis)  
 [Modelling Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
