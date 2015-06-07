@@ -2,14 +2,14 @@
 * No content?
 * This page is for bio background, may link to Viral Assembly page and model
 `
-#Plant Signalling and Defenses
-###Overview
-###RNA Silencing
-###Pathogen Associated Molecular Patterns (PAMP)
-###Hypersensitive Response (HR)</h3></li>
-###Systemic Acquired Resistance (SAR)
-###Signalling - Interplant
-###Signalling - Intraplant
+# Plant Signalling and Defenses
+### Overview
+### RNA Silencing
+### Pathogen Associated Molecular Patterns (PAMP)
+### Hypersensitive Response (HR)</h3></li>
+### Systemic Acquired Resistance (SAR)
+### Signalling - Interplant
+### Signalling - Intraplant
 `
 
 ## Viral motion through plants
