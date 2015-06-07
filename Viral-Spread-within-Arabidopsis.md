@@ -1,7 +1,7 @@
 *things to fix*
 * No content?
 * This page is for bio background, may link to Viral Assembly page and model
-`
+
 # Plant Signalling and Defenses
 
 ### Overview
@@ -10,14 +10,13 @@
 
 ### Pathogen Associated Molecular Patterns (PAMP)
 
-### Hypersensitive Response (HR)</h3></li>
+### Hypersensitive Response (HR)
 
 ### Systemic Acquired Resistance (SAR)
 
 ### Signalling - Interplant
 
 ### Signalling - Intraplant
-`
 
 ## Viral motion through plants
 
