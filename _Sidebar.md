@@ -1,19 +1,19 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
-
 **Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
 [sgRNA Scaffold Redesign](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Scaffold-Redesign)
 
 **Math Modelling**  
-[Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
 [Cauliflower Mosaic Virus (CaMV)](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
-[CaMV Spread within Arabidopsis](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Spread-within-Arabidopsis)  
+[CaMV Spread within Arabidopsis](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Spread-within-Arabidopsis)
+[CRISPR/Cas9 Targeting](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Targeting)
 [Modelling Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
 [Modelling Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)  
-[CRISPR/Cas9 Model Background](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Biology-Background)
+[Modelling CRISPR/Cas9](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-CRISPR-Cas9)
 
-**Bioinformatics**  
+**Bioinformatics/Coding**
+[Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-gRNA-Target-Design)  
 [PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)  
 [PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)  
