@@ -6,6 +6,12 @@
 
 ### Overview
 
+As a result of the vulnerabilities of plants towards various attacks by pathogens and herbivores, as well as environmental damage, plants have developed several lines of defense in order to mitigate damage. These include the first response towards pathogens, basal resistance, where microbe-associated molecular patterns (MAMP) are recognized and defense mechanisms are triggered. (Klessig et al., 2000) Later waves of defense include RNA silencing, as well as the hypersensitive response (HR) (Klessig et al., 2000). Even after the initial pathogen threat is over, plants are able to develop a long-term state of systematic resistance, similar to being immunized against the specific pathogen. (Klessig et al., 2000) In addition to these defenses, plants such as the _Arabidopsis thaliana_ have developed complex systems for defense signaling. These include the intercellular interactions of different chemical signals to target defense mechanisms to a certain area of the plant, (Klessig et al., 2000) as well as interplant signaling, so that when a nearby plant is attacked, neighbouring plants are alerted to this, and as a result increase production of defense-related molecules (Song et al., 2010).   
+
+Klessig, D. F. et al. 2000. “Nitric Oxide and Salicylic Acid Signaling in Plant Defense.” Proceedings of the National Academy of Sciences 97(16): 8849–55. http://www.pnas.org/content/97/16/8849.full.pd (June 8, 2015).
+
+Song, Yuan Yuan et al. 2010. “Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.” PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).
+
 ### RNA Silencing
 
 ### Pathogen Associated Molecular Patterns (PAMP)
