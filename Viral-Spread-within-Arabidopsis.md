@@ -26,6 +26,10 @@ In additional to working concurrently with each other, NO and H2O2 also interact
 
 ### Signalling - Intraplant
 
+As a response to attacks by pathogens, plants can signal this to other plants through chemical emissions in the air. Additionally, plants may also potentially be able to communicate through common mycorrhizal networks (CMN) created by mycorrhizal fungi, connecting the roots of different plants together (Song et al., 2010). Mycorrhizal fungi found in the soil have a symbiotic relationship between them and the roots and the roots of the plants, as well as giving additional defense to the plant itself (Song et al., 2010). They allow nutrients, carbon and water to travel from plant to plant (Song et al., 2010). Song et al studied the potential of the CMN carry plant communication signals in tomato plants. The reception of these signals from infected plants is highly advantageous to non-infected, neighbouring plants, as it allows the non-infected plant to increase their defenses, including increased levels of defends enzymes, and the expression of genes related to their defenses (Song et al., 2010). In Song et al, they measured the levels of six defense enzymes in tomato plants: peroxidase (POD), polyphenol oxidase (PPO), chitinase, β-1,3-glucanase, phenylalanine ammonia-lyase (PAL) and lipoxygenase (LOX). The levels of all of the of the measured defense enzymes as well as gene expression encoding for these enzymes increased in CMN connected plants in the presence of a _A.solani_ pathogen challenge (Song et al., 2010). It was proposed in the study that the speed of intercellular signals is faster than the transfer of signal molecules in the CMN, and that it gives a greater advantage over air-spread chemical signals due to the different factors such as the unpredictability of the wind and the space between plants. (Song et al., 2010). 
+
+**Song, Yuan Yuan et al. 2010. “Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.” PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).**
+
 ## Viral motion through plants
 
 ## Signaling and defenses
