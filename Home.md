@@ -6,15 +6,16 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 ## Math Modelling Documentation
 
-* [Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
-* [Cauliflower Mosaic Virus (CaMV) Genome and Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)
+* [Cauliflower Mosaic Virus (CaMV) Genome and Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 * [CaMV Spread within Arabidopsis](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Spread-within-Arabidopsis)  
+* [CRISPR/Cas9 Targeting](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Targeting)  
 * [Modelling Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
-* [Modelling Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)  
-* [CRISPR/Cas9 Model Background](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Biology-Background)
+* [Modelling Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)    
+* [Modelling CRISPR/Cas9](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-CRISPR-Cas9)
 
 ## Bioinformatics Documentation
 
+* [Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
 * [Designing gRNA Targets to knock out CaMV](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-gRNA-Target-Design)
 * [PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)
 * [PyMOL/PyRosetta for Linux](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Linux)
