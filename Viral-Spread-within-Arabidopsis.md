@@ -13,7 +13,7 @@ Klessig, D. F. et al. 2000. “Nitric Oxide and Salicylic Acid Signaling in Plan
 Song, Yuan Yuan et al. 2010. “Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.” PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).
 
 ### RNA Silencing
-
+TO BE WRITTEN
 ### Pathogen Associated Molecular Patterns (PAMP)
 
 ### Hypersensitive Response (HR)
