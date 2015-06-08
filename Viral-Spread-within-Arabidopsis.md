@@ -1,5 +1,6 @@
 *things to fix*
 * This page is for bio background, may link to Viral Assembly page and model
+* Put references in their own section at the end.
 
 # Plant Signalling and Defenses
 
@@ -59,3 +60,6 @@ Microtubules are a key component of intercellular transmission as well as intrac
 
 ## Between plants
 Cauliflower Mosaic Virus, like the majority of plant-infecting viruses, is transmitted between host plants by vectors – in this case, aphids (Whitfield et al., Virology, 2015). Almost 30% of all plant viruses currently described are spread by aphids (Brault et al., 2010).
+
+## References
+*please put references here*
