@@ -49,10 +49,12 @@ As a response to attacks by pathogens, plants can signal this to other plants th
 
 ## Intracelluar
 The virus is transported as an icosahedral virion containing its packaged dsDNA (Carrington et al. 1996). Typically, the plant viruses that are transmitted using insect vectors use actin for intracellular transport (Niehl et al, 2013). However, microtubules play an important role in the transport of CaMV (Niehl et al., 2013). 
+
 The plant’s endocytic pathway is also utilized by CaMV for transport, using three tyrosine-sorting signals. These signals are integral for the formation of microtubules that the virus induces in the plant in order to further its intracellular and intercellular transport. (Carluccio and Stavolone, 2014)
 
 ## Intercellular
 Cauliflower mosaic virus exploits host transport mechanisms in order to spread. Neighbouring plant cells share cytoplasmic connections through connections called plasmodesmata. These symplastic connections are exploited by CaMV to spread to neighbouring cells, but it is a fairly slow process. The virions must travel between the plasma membrane and the desmotubule (cytoplasmic channel) of the plasmodesmata, a very narrow passage. The size of molecule able to diffuse through the plasmodesmata is determined by the size exclusion limit (SEL), which is affected by the gating properties of the plasmodesmata. In another slow cell-to-cell process, the virus can move through tubules formed through the cell wall. However, CaMV is able to spread to different regions of the plant quite quickly using the plant’s phloem (sugar-transport network). (Carrington et al. 1996)
+
 Microtubules are a key component of intercellular transmission as well as intracellular motion. They form viral inclusions that encourage uptake by aphids (the major plant-to-plant transport agent) and of viral factories (Niehl et al., 2013). CaMV can induce the formation of microtubules in order to increase its rate of spread (Carrington et al. 1996).
 
 ## Between plants
