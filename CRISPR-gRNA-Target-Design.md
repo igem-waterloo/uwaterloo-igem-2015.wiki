@@ -79,7 +79,7 @@ The specific steps we followed to generate our gRNA sequences were as follows:
    gRNA candidates in the masked genome. Note that Benchling has updated their algorithms since our design was
    carried out so that such partly-masked candidates are not assigned scores.
 
-The gRNA candidates from Benchling may be found in this [link to spreadsheet once uploaded to github](#). The gRNA found in the masked genome are in one sheet and the gRNA in the unmasked genome in another. Each off-target score in the Benchling interface is a link, which brings up the matches found:
+The gRNA candidates from Benchling may be found in this [excel file on our github](https://github.com/igem-waterloo/uwaterloo-igem-2015/blob/master/gRNA_target_design/Benchling_all_gRNA_annotated.xlsx). The gRNA found in the masked genome are in one sheet and the gRNA in the unmasked genome in another. Each off-target score in the Benchling interface is a link, which brings up the matches found:
 
 ![Benchling screenshot showing matches that lead to an off-target score.](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/benchling.png)
 
@@ -103,7 +103,7 @@ For every gene accession number provided, we used [NCBI Nucleotide](http://www.n
   the first 100 nucleotides of each transcript (i.e. as close to the promoter as possible) and chose a few
   candidates to BLAST, eventually choosing one gRNA target for each transcript.
 
-The top sets of candidates for each design can be found in [link to spreadsheet once in github](#) and the chosen gRNA are highlighted in green.
+The top sets of candidates for each design can be found in [this excel file on our github](https://github.com/igem-waterloo/uwaterloo-igem-2015/blob/master/gRNA_target_design/Benchling_final_gRNA.xlsx) and the chosen gRNA are highlighted in green.
 
 ### References
 
