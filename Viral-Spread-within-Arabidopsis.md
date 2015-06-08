@@ -20,7 +20,7 @@ Another intercellular signaling molecule is nitric oxide (NO), found primarily i
 
 In additional to working concurrently with each other, NO and H2O2 also interact with a whole host of other signaling molecules, such as jasmonic acid, ethylene, and salicylic acid (Neill et al, 2002), which have to be taken into consideration when studying intercellular plant signaling as a whole.
 
-Neill, S. J. 2002. “Hydrogen Peroxide and Nitric Oxide as Signalling Molecules in Plants.” Journal of Experimental Botany 53(372): 1237–47. http://jxb.oxfordjournals.org/content/53/372/1237.full (April 27, 2015).
+**Neill, S. J. 2002. “Hydrogen Peroxide and Nitric Oxide as Signalling Molecules in Plants.” Journal of Experimental Botany 53(372): 1237–47. http://jxb.oxfordjournals.org/content/53/372/1237.full (April 27, 2015).**
 
 ### Systemic Acquired Resistance (SAR)
 
