@@ -12,7 +12,7 @@
 [Modelling Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)  
 [Modelling CRISPR/Cas9](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-CRISPR-Cas9)
 
-**Bioinformatics/Coding**
+**Bioinformatics/Coding**  
 [Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
 [Designing sgRNA Targets for CaMV Immunity](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-gRNA-Target-Design)  
 [PyMOL/PyRosetta for Windows](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Windows)  
@@ -22,7 +22,7 @@
 [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)
 
 **Teamwide Documentation**  
-[Q & A](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Q-&-A)
+[Q & A](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Q-&-A)  
 [Outreach](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)  
 [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)  
 [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
