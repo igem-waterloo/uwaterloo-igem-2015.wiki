@@ -3,7 +3,8 @@
 **Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
 [sgRNA Scaffold Redesign](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Scaffold-Redesign)
-[Cas9/dCas9 Target Plasmid Construction]
+[Target Plasmid Construction](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Target-Plasmid-Construction)
+
 **Math Modelling**  
 [Cauliflower Mosaic Virus (CaMV)](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
 [CaMV Spread within Arabidopsis](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Spread-within-Arabidopsis)
