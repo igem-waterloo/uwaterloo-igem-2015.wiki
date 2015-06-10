@@ -49,7 +49,8 @@ CaMV-TAVD6 - mutation in miniTAV domain, cannot replicate in turnip. No viral lo
 
 ### Intracellular Plant Defenses
 
-Simplified model for signal transduction in plant defense responses. (Yang et al. 1997)
+![Figure 3 from Yang et al. 1997 showing simplified signal transduction in plant defence responses.](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/yangetalfigure3.png)
+Simplified model for signal transduction in plant defence responses, reproduced from Figure 3 in Yang et al. (1997).
 
 Elicitors tend to be AVR/antivirulence proteins within viruses. 
 
