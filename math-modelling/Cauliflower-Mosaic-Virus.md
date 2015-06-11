@@ -27,6 +27,9 @@ In nature, CaMV is spread through aphid transmission and usually targets Brassic
 6. Among these, P5 replicates the genome by reverse transcription using 35S RNA as a template.  
 7. The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles the electron dense inclusion bodies, so new virus particles are created. 
 
+![Steps of CaMV Replication shown inside a plant cell.](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/camvreplication.png)
+Steps in CaMV Replication, reproduced from **which paper???**.
+
 Said more formally by Khelifa et al. 2010:
 
 > Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995).
