@@ -6,6 +6,6 @@ The scaffold consists of six parts. Starting at the 21st bp of the sgRNA (ie. af
 
 Research from Briner et al. (2014) provides a lot of information about the effects of mutant sgRNAs on SpyCas9 functionality. To test the effects of the sgrRNA scaffold mutations, they used an in vitro and an in vivo method. The in vitro method was a biochemical assay where isolated gRNA, SpyCas9, and target DNA were mixed together in a buffered solution, followed by a diagnostic agarose gel electrophoresis experiment to determine the final lengths of DNA after this cleavage period. 
 
-The in vivo method used HEK-293 cell lines that were modified to express SpyCas9 and sgRNAs. These cells were then exposed to the target DNA 
+The in vivo method used HEK-293 cell lines that were modified to express SpyCas9 and sgRNAs. These cells were then exposed to the target DNA, followed by a T7E1 assay that 
 
 First, the lower stem is tolerant to individual substitutions, insertions, and deletions.
