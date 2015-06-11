@@ -34,6 +34,13 @@ _Apparently inclusion bodies prevent release of lots of viral particles until an
 #### What are the cellular limitations on viral assembly?
 * Relevant state variables
 
+### Tridimensional Task Force
+
+#### What are the domains (specific residues) of Cas9 that are involved with 1) PAM binding and 2) gRNA binding? How do they differ across different Cas9s?
+
+#### What are the steps of initiation of R-loop unwinding of DNA?
+* i.e. between PAM site recognition and testing R-loop matching
+
 ### Relevant for many folks
 
 #### What plant defenses do we need to take into account for this model?
