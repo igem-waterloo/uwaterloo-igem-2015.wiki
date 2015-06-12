@@ -3,7 +3,7 @@
 * Where is your references section?
 * Possibly combine proposed model overview with previous sections
 
-### Using CRISPR to target viruses = creates indels
+## Using CRISPR to target viruses = creates indels
 
 * HepB Paper, Dong et al., Seeger & Sohn
 * Paper demonstrating that messing w/ P6 can slow viral spread (Love et al.)
@@ -15,13 +15,20 @@ Quoting from Addgene's [CRISPR: A Practical Guide](https://www.addgene.org/CRISP
 >In order to maximize the effect of gene disruption, target sequences should be chosen near the N-terminus of the coding region of the gene of interest (Learn more about Designing gRNAs). Typically, the target sequence is selected to introduce a DSB within the first or second exon of the gene. It is important not to design targets to introns (non-coding regions), as repair of the DSB in that region will not disrupt the target gene. The changes introduced by this use of the CRISPR system are permanent to the genomic DNA of the organism. 
 
 
-### NHEJ Models / why NHEJ is source of 
+## NHEJ Models
 
 Non Homologous End Joining (NHEJ) is the process of repairing double stranded breaks in the DNA without the presence of a homologous chromosome. This mechanism exists in both prokaryotes and eukaryotes however the proteins involved are different. Multicellular eukaryotes (not yeast) involve the proteins: Ku70/80, Pol &#956;/&#955;, Artemis:DNA-PKcs, PNK and XRCC4 (Lieber, 2010).
 
-Li et al. proposes a model that is - as they describe - like a second order model. It involves the binding of Ku70/80 and Artemis first to each of the broken ends independently, and then a synapse is formed at which point the repair occurs via binding of XRCCR DNA Ligase. The authors used data from previous papers to determine parameters of the system. The work they reference (Reynolds et al.) discusses the apparent half-life of repair, approximately 8min with the limiting reaction being the ligasing. However, Ku70/80 binding occurs at a much faster rate on the order of a minute. This model is an ODE model and makes assumptions of Large Numbers and Fast Diffusion for its construction. However the rate parameters can be used as an estimate of probabilities of repair given a cut. It is important to note that in these papers, all cuts are performed using radiation and therefore do not reflect the nature of a CRISPR/Cas9 cut. Even more significantly, papers distinguish between two types of cuts: complex and simple. The simple ones repair fairly quickly via NHEJ however the more complicated ones repair at a much slower rate. It is suggested that the complex cuts involve overhang; CRISPR/Cas9 involves clean cuts and therefore it is more likely to be repaired via the fast acting mechanism.
+Li et al. proposes a second order ODE model. As such, it makes assumptions of Large Numbers and Fast Diffusion for its construction. Still, the rate parameters can be used as an estimate of probabilities of repair given a cut.
 
-* Describe existing model...
+* The model involves:
+  1. The binding of Ku70/80 and Artemis to each of the broken ends.
+  2. The formation of a synapse.
+  3. Repair via binding of XRCCR DNA Ligase.
+* The authors used data from previous papers to determine parameters of the system. The work they reference (Reynolds et al.) discusses the apparent half-life of repair, approximately 8min with the limiting reaction being the ligasing. However, Ku70/80 binding occurs at a much faster rate on the order of a minute.
+* It is important to note that in these papers, all cuts are performed using radiation and therefore do not reflect the nature of a CRISPR/Cas9 cut.
+
+In general, papers distinguish between two types of cuts: complex and simple. The simple ones repair fairly quickly via NHEJ however the more complicated ones repair at a much slower rate. It is suggested that the complex cuts involve overhang; CRISPR/Cas9 involves clean cuts and therefore it is more likely to be repaired via the fast acting mechanism.
 
 ## Cas9 dynamics 
 
@@ -42,13 +49,17 @@ After a cut has occurred, the plant will try to repair the viral DNA through non
 
 It should be noted that the Cas9 protein may not unbind quickly after making a cut. This could slow or alter the NHEJ process or perhaps prevent other Cas9s from binding to the target. This unbinding process will be an important area of research for our model.
 
-### Simulation Overview
+## Simulation Overview
 
-Given the above description of the models involved, it is clear that a fairly complicated simulator needs to be constructed in order to gather results. The simulation is multi-stage. First, CRISPR/Cas9 initial conditions are set in the various compartments of the plant cell (nucleus, cytoplasm) and are assumed constant. This can be discovered using the CRISPR/Cas9 model suggested. Once determined, the initial viral genome (default) will enter the nucleus and a stochastic model solver is used to simulate various scenarios of interaction between the viral genome and CRISPR/Cas9.
+Given the above description of the models involved, it is clear that a fairly complicated simulator needs to be constructed in order to gather results. The simulation is multi-stage.
 
-The probability of CRISPR/Cas9 performing a cut is dependant on the number of target sites on the genome as well as the steady-state concentration. As soon as a cut is performed, the stochastic solver can predict (simulate) when Ku70/80 (part of the NHEJ process) will bind and begin the repair process. Note that before this repair process occurs, a CRISPR/Cas9 complex can still come in and perform a slicing action, which may in turn cause a large deletion! The simulate must account for this action in combination with NHEJ repairing this deletion by just combining the two larger components.
+* First, CRISPR/Cas9 initial conditions are set in the various compartments of the plant cell (nucleus, cytoplasm) and are assumed constant. This can be discovered using the CRISPR/Cas9 model suggested. Once determined, the initial viral genome (default) will enter the nucleus and a stochastic model solver is used to simulate various scenarios of interaction between the viral genome and CRISPR/Cas9.
 
-At the timestep that a repair is predicted to occur, the DNA is repaired with some probabilistically determined indel as described by papers above. Once this insertion occurs, a snapshot of the system can be taken to describe what state the virus genome is at. Note that this new genome will have slightly differing binding probabilities for Cas9. This simulation should continue for as long as possible; the snapshots can be used to determine the possible genomes after targetting the virus over and over again and can be passed on to the Protein group in order to asses viability. Once viability is determined, the expected length of time before Cas9 kills a virus can be evaluated.
+* The probability of CRISPR/Cas9 performing a cut is dependant on the number of target sites on the genome as well as the steady-state concentration. As soon as a cut is performed, the stochastic solver can predict (simulate) when Ku70/80 (part of the NHEJ process) will bind and begin the repair process.
+>Note that before this repair process occurs, a CRISPR/Cas9 complex can still come in and perform a slicing action, which may in turn cause a large deletion! The simulate must account for this action in combination with NHEJ repairing this deletion by just combining the two larger components.
+
+* At the timestep that a repair is predicted to occur, the DNA is repaired with some probabilistically determined indel as described by papers above. Once this insertion occurs, a snapshot of the system can be taken to describe what state the virus genome is at.
+>Note that this new genome will have slightly differing binding probabilities for Cas9. This simulation should continue for as long as possible; the snapshots can be used to determine the possible genomes after targetting the virus over and over again and can be passed on to the Protein group in order to asses viability. Once viability is determined, the expected length of time before Cas9 kills a virus can be evaluated.
 
 The team has decided upon the use of the following tools to perform the necessary simulation:
 * Python 2.7.x
@@ -56,7 +67,7 @@ The team has decided upon the use of the following tools to perform the necessar
 * MATLAB - for ODE modelling, version shouldn't matter
 * matplotlib - for rendering via python
 
-### Proposed Model Overview
+## Proposed Model Overview
 
 * **OUTPUT** = valid genomic transcripts created over time (include valid in terms of which genes)
 * Start with a viral genome with all proteins functional. By putting the viral through 
