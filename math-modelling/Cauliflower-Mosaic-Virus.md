@@ -28,6 +28,7 @@ In nature, CaMV is spread through aphid transmission and usually targets Brassic
 7. The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles the electron dense inclusion bodies, so new virus particles are created. 
 
 ![Steps of CaMV Replication shown inside a plant cell.](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/camvreplication.png)
+
 Steps in CaMV Replication, reproduced from Haas et al. 2002.
 
 Said more formally by Khelifa et al. (2010):
@@ -37,7 +38,7 @@ Said more formally by Khelifa et al. (2010):
 Macia (2009) clarifies the term "electron dense inclusion bodies":
 > In plant cells infected by CaMV, two different viral inclusion bodies emerge, the electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB.  
 
-These values are verified by other sources such as Bak et al. (2013). 
+This 95%/5% distribution values are verified by other sources such as Bak et al. (2013). 
 
 The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010).  P6 was first detected around 15 hours post infection (hpi) (Khelifa et al. 2010) thus steps 1-5 occur over ~15 hours and the remaining steps are ~6 hours.  Further cell-to-cell movement of virus particles is accomplished through tubules, targeting to the nucleus and aphid uptake.  
 
