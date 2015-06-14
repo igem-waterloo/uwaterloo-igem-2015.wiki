@@ -28,13 +28,16 @@ In nature, CaMV is spread through aphid transmission and usually targets Brassic
 7. The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles the electron dense inclusion bodies, so new virus particles are created. 
 
 ![Steps of CaMV Replication shown inside a plant cell.](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/camvreplication.png)
-Steps in CaMV Replication, reproduced from **which paper???**.
+Steps in CaMV Replication, reproduced from Haas et al. 2002.
 
-Said more formally by Khelifa et al. 2010:
+Said more formally by Khelifa et al. (2010):
 
-> Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995).
+> Once introduced within a host cell, virions migrate to the nuclear envelope, where they presumably decapsidate (Karsies et al., 2002). The viral genomes then enter the nucleus where they form minichromosomes that are transcribed by the host RNA polymerase II to generate two mRNAs, the polycistronic 35S RNA comprising the entire genome encoding 6 proteins, and the 19S RNA encoding a single protein, P6. In the cytoplasm, P6 is translated from the 19S RNA and aggregates in small inclusion bodies, where it transactivates translation of all other viral proteins from the 35S RNA, P1 through P5.  The 35S RNA is also the template for the production of viral genomic DNA, which is probably encapsidated into virions during or shortly after its synthesis (Mesnard and Carriere, 1995).  The progeny virions are sequestered mostly into the P6 inclusions that grow over time and form numerous viral factories — the so-called electron dense inclusions (Khelifa et al. 2010).  
 
->The progeny virions are sequestered mostly into the P6 inclusions that grow over time and form viral factories—the so-called electron dense inclusions (Khelifa et al. 2010).  In plant cells infected by CaMV, two different viral inclusion bodies emerge, the so-called electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB (Macia, 2009). 
+Macia (2009) clarifies the term "electron dense inclusion bodies":
+> In plant cells infected by CaMV, two different viral inclusion bodies emerge, the electron-lucent inclusion bodies (elIB) and electron-dense inclusion bodies (edIB). Studies show that the inclusion bodies precisely control, besides other viral functions, the aphid-transmission of CaMV. In fact, the constituents of the transmissible complex are stored differentially in the two inclusion bodies. 95% of the virus particles, in complex with P3, are contained in the edIB where they are enclosed in a matrix composed of viral protein P6. The remaining 5% of the virus particles are confined, together with all of the helper protein P2, in the elIB.  
+
+These values are verified by other sources such as Bak et al. (2013). 
 
 The length of a single replication cycle for CaMV was found to be 21 hours across multiple host plants (Khelifa et al. 2010).  P6 was first detected around 15 hours post infection (hpi) (Khelifa et al. 2010) thus steps 1-5 occur over ~15 hours and the remaining steps are ~6 hours.  Further cell-to-cell movement of virus particles is accomplished through tubules, targeting to the nucleus and aphid uptake.  
 
@@ -120,8 +123,11 @@ The primary differences are that the dsDNA in HBV must be processed to produce c
 ### References
 
 1. Adie, Bruce A.T. et al., (2007). *ABA Is an Essential Signal for Plant Resistance to Pathogens Affecting JA Biosynthesis and the Activation of Defenses in Arabidopsis*. The Plant Cell (Vol 19, p. 1665-1681). DOI: 10.1105/tpc.106.048041.
-2. Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
-3. Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
-4. Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
-5. Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
+2. Bak, A. et al., (2013). *Virus Factories of Cauliflower Mosaic Virus Are Virion Reservoirs That Engage Actively in Vector Transmission*. J Virol (Vol 87, p. 12207 - 12215). DOI: 10.1128/JVI.01883-13.
+3. Haas, M., Bureau, M., Geldreich, A., Yot, P., Keller, M. (2002).  *Cauliflower Mosaic Virus: still in the news*. Mol Plant Pathol (Vol 3, p. 419-429).  DOI: 10.1046/j.1364-3703.2002.00136.x.
+4. Khelifa, M., Massé, D., Blanc, S. and Drucker, M. (2010). *Evaluation of the minimal replication time of Cauliflower mosaic virus in different hosts*. Virology 296, 238-245.
+5. Laird et al. (2013). Identification of the domains of cauliflower mosaic virus protein P6 responsible for suppression of RNA silencing and salicylic acid signalling. J Gen Virol (Vol. 94, p. 2777-2789). DOI: 10.1099/vir.0.057729-0
+6. Macia, J. (2009). UMR BGPI (Biologie et Génétique des Interactions Plante-Parasite) Cirad, Inra, SupAgro - France. Retrieved June 4, 2015, from http://umr-bgpi.cirad.fr/equipes/equipe2-uk-detail.htm  
+7. Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
+8. Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
 *The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
