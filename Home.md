@@ -27,6 +27,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 ## Teamwide Documentation
 
 * [Q & A](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Q-&-A)
+* [What does this paper mean?](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/What-does-this-paper-mean%3F)
 * [Outreach Activities](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Outreach)
 * [Collaboration](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Collaboration)
 * [Sponsors](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Sponsors)
