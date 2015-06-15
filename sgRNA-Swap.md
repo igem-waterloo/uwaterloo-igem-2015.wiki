@@ -12,3 +12,5 @@ Research from Briner et al. (2014) provides a lot of information about the effec
 The in vivo method used HEK-293 cell lines that were modified to express SpyCas9 and sgRNAs. These cells were then exposed to the target DNA, followed by a T7E1 assay that 
 
 First, the lower stem is tolerant to individual substitutions, insertions, and deletions.
+
+## Nishimasu et al. Research into Crystal Structure
