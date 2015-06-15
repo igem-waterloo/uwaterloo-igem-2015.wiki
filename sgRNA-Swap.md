@@ -5,7 +5,7 @@ The entire sgRNA is approximately 100 base-pairs (bps) long and 20bps of this 10
 
 The scaffold consists of six parts. Starting at the 21st bp of the sgRNA (ie. after the gRNA), there is: the lower stem, the bulge, the upper stem, the nexus, and two hairpins. These components vary in size an numbers depending on the cognate Cas9. Not all bacteria use the same Cas9, meaning that there is a variety of sgRNA scaffolds corresponding to orthogonal Cas9 enzymes. Our Cas9 is derived from Streptococcus Pyogenes and will be shortened to SpyCas9 for brevity. 
 
-#Briner et al. Research in sgRNA Scaffold Structure
+##Briner et al. Research in sgRNA Scaffold Structure
 
 Research from Briner et al. (2014) provides a lot of information about the effects of mutant sgRNAs on SpyCas9 functionality. To test the effects of the sgrRNA scaffold mutations, they used an in vitro and an in vivo method. The in vitro method was a biochemical assay where isolated gRNA, SpyCas9, and target DNA were mixed together in a buffered solution, followed by a diagnostic agarose gel electrophoresis experiment to determine the final lengths of DNA after this cleavage period. 
 
