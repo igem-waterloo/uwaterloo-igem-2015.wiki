@@ -1,8 +1,9 @@
 *things to fix*
 * Use (lastname year) citations, easier to follow and edit later. We can ultimately switch to ordinal
 * Wall of text! Break up with subheadings, use bolded text to highlight important sections, use bullets where appropriate
+* _Should be better now!_
 
-##Overview
+#Overview
 
 Most of the existing work on infection spread has focused on the cellular and population levels; the middle ground of **within-host spread is relatively unexplored**. However, the mechanisms discussed above, of both short- and long-range viral transport discussed above provide a basis for understanding, which has been mathematized by several papers from Santiago Elena’s lab. 
 
