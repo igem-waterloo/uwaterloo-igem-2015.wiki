@@ -14,3 +14,11 @@ The in vivo method used HEK-293 cell lines that were modified to express SpyCas9
 First, the lower stem is tolerant to individual substitutions, insertions, and deletions.
 
 ## Nishimasu et al. Research into Crystal Structure
+
+Investigation of the crystal structure of the Cas9/sgRNA/DNA target structure be Nishimasu et al. (2014) identified several important features of the sgRNA/protein interface relevant to the design of the modified sgRNA. Mostly importantly, the base of the stem loop (referred to as the repeat-antirepeat duplex by Nishimasu et al.) is a G-U (non-Watson-Crick) pair. It also revealed that Cas9 binds to the phosphate backbone of the helix formed by the next 5 bases (22-26) and their pairs (49-45) of the sgRNA lower stem. This supports previous findings (Briner et al. 2014) that suggest that sgRNA binding is independent of the sequence of the lower stem. 
+
+This means that the sgRNA lower stem can be replaced by any restriction enzyme site beginning with a G, and only one restriction site will be present in the DNA (see image below).
+
+![sgRNA Modification](https://github.com/mglubber/uwaterloo-igem-2015/blob/master/sgRNA_swap/sgRNA_mod_pic.jpg)
+
+The non-Watson-Crick pairing means only one restriction site is added to the DNA sequence, so only one location will be cut. This allows the scaffold RNA to be synthesized separately from the guide.
