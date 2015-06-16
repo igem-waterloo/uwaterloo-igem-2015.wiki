@@ -1,16 +1,16 @@
 *things to fix*
-* This page is for bio background, may link to Viral Assembly page and model
-* Put references in their own section at the end.
+* **Missing References**: Brault, Carluccio and Stavolone, Carrington et al. 1996, Niehl. Put these in the references section at the end!
 
 # Plant Signalling and Defenses
+
+Overview of plant defence network, from Yang et al. (1997)L
+
+![Figure showing plant defenses signalling network, reproduced from Yang et al. (1997)](http://igem.uwaterloo.ca/wp-content/uploads/2015/06/yangetalfigure3.png)
+
 
 ### Overview
 
 As a result of the vulnerabilities of plants towards various attacks by pathogens and herbivores, as well as environmental damage, plants have developed several lines of defense in order to mitigate damage. These include the first response towards pathogens, basal resistance, where microbe-associated molecular patterns (MAMP) are recognized and defense mechanisms are triggered. (Klessig et al., 2000) Later waves of defense include RNA silencing, as well as the hypersensitive response (HR) (Klessig et al., 2000). Even after the initial pathogen threat is over, plants are able to develop a long-term state of systematic resistance, similar to being immunized against the specific pathogen. (Klessig et al., 2000) In addition to these defenses, plants such as the _Arabidopsis thaliana_ have developed complex systems for defense signaling. These include the intercellular interactions of different chemical signals to target defense mechanisms to a certain area of the plant, (Klessig et al., 2000) as well as interplant signaling, so that when a nearby plant is attacked, neighbouring plants are alerted to this, and as a result increase production of defense-related molecules (Song et al., 2010).   
-
-Klessig, D. F. et al. 2000. “Nitric Oxide and Salicylic Acid Signaling in Plant Defense.” Proceedings of the National Academy of Sciences 97(16): 8849–55. http://www.pnas.org/content/97/16/8849.full.pd (June 8, 2015).
-
-Song, Yuan Yuan et al. 2010. “Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.” PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).
 
 ### RNA Silencing
 TO BE WRITTEN
@@ -26,21 +26,13 @@ Another intercellular signaling molecule is nitric oxide (NO), found primarily i
 
 In additional to working concurrently with each other, NO and H2O2 also interact with a whole host of other signaling molecules, such as jasmonic acid, ethylene, and salicylic acid (Neill et al, 2002), which have to be taken into consideration when studying intercellular plant signaling as a whole.
 
-**Neill, S. J. 2002. “Hydrogen Peroxide and Nitric Oxide as Signalling Molecules in Plants.” Journal of Experimental Botany 53(372): 1237–47. http://jxb.oxfordjournals.org/content/53/372/1237.full (April 27, 2015).**
-
 ### Systemic Acquired Resistance (SAR)
 
 The systemic acquired resistance (SAR) defense mechanism, or immunization of plants, is a broad, long-term increased resistant to future infections. (Ryals et al., 1994) This is similar to the increased resistance against diseases in mammals, after having been infected. (Ryals et al., 1994) It is important to note that this resistance is not triggered by mechanical damage caused by factors such as herbivore attack. (Ryals et al., 1994) This mechanism is only activated after a pathogen is detected within the plant, triggering defenses through signals (Ryals et al., 1994) Salicylic acid (SA) has been identified as a molecule with an indispensable role in the pathway to systemic acquired resistance. (Klessig et al., 2000) Additionally, NO also has an important role in activating systemic acquired resistance. (Klessig et al., 2000) During the initial wave of defense after pathogen detection, there is an “oxidative burst” wherein levels of oxidative species suddenly increase. (Klessig et al., 2000) This is accompanied by cell wall protein linkage, the activation of kinase and increased gene expression defensive genes. (Klessig et al., 2000) A second wave of defense is found in the hypersensitive response, wherein lesions form (from programmed cell death). (Klessig et al., 2000) NO and SA play an interconnected role with each other, where reactive oxygen species (ROS) such as NO have been observed accumulating SA, and in turn, SA triggers ROS production (including NO and H2O2). (Klessig et al., 2000) 
 
-**Ryals, J., S. Uknes, and E. Ward. 1994. “Systemic Acquired Resistance.” Plant physiology 104(4): 1109–12. http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=159270&tool=pmcentrez&rendertype=abstract (June 8, 2015).**
-
-**Klessig, D. F. et al. 2000. “Nitric Oxide and Salicylic Acid Signaling in Plant Defense.” Proceedings of the National Academy of Sciences 97(16): 8849–55. http://www.pnas.org/content/97/16/8849.full.pd (June 8, 2015).**
-
 ### Signalling - Interplant
 
 As a response to attacks by pathogens, plants can signal this to other plants through chemical emissions in the air. Additionally, plants may also potentially be able to communicate through common mycorrhizal networks (CMN) created by mycorrhizal fungi, connecting the roots of different plants together (Song et al., 2010). Mycorrhizal fungi found in the soil have a symbiotic relationship between them and the roots and the roots of the plants, as well as giving additional defense to the plant itself (Song et al., 2010). They allow nutrients, carbon and water to travel from plant to plant (Song et al., 2010). Song et al studied the potential of the CMN carry plant communication signals in tomato plants. The reception of these signals from infected plants is highly advantageous to non-infected, neighbouring plants, as it allows the non-infected plant to increase their defenses, including increased levels of defends enzymes, and the expression of genes related to their defenses (Song et al., 2010). In Song et al, they measured the levels of six defense enzymes in tomato plants: peroxidase (POD), polyphenol oxidase (PPO), chitinase, β-1,3-glucanase, phenylalanine ammonia-lyase (PAL) and lipoxygenase (LOX). The levels of all of the of the measured defense enzymes as well as gene expression encoding for these enzymes increased in CMN connected plants in the presence of a _A.solani_ pathogen challenge (Song et al., 2010). It was proposed in the study that the speed of intercellular signals is faster than the transfer of signal molecules in the CMN, and that it gives a greater advantage over air-spread chemical signals due to the different factors such as the unpredictability of the wind and the space between plants. (Song et al., 2010). 
-
-**Song, Yuan Yuan et al. 2010. “Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.” PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).**
 
 ## Viral motion through plants
 
@@ -62,4 +54,9 @@ Microtubules are a key component of intercellular transmission as well as intrac
 Cauliflower Mosaic Virus, like the majority of plant-infecting viruses, is transmitted between host plants by vectors – in this case, aphids (Whitfield et al., Virology, 2015). Almost 30% of all plant viruses currently described are spread by aphids (Brault et al., 2010).
 
 ## References
-*please put references here*
+
+1. Klessig, D. F. et al. 2000. *Nitric Oxide and Salicylic Acid Signaling in Plant Defense.* Proceedings of the National Academy of Sciences 97(16): 8849–55. http://www.pnas.org/content/97/16/8849.full.pd (June 8, 2015).
+1. Neill, S. J. 2002. “Hydrogen Peroxide and Nitric Oxide as Signalling Molecules in Plants.” Journal of Experimental Botany 53(372): 1237–47. http://jxb.oxfordjournals.org/content/53/372/1237.full (April 27, 2015).
+1. Ryals, J., S. Uknes, and E. Ward. 1994. *Systemic Acquired Resistance.* Plant physiology 104(4): 1109–12. http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=159270&tool=pmcentrez&rendertype=abstract (June 8, 2015).
+1. Song, Yuan Yuan et al. 2010. *Interplant Communication of Tomato Plants through Underground Common Mycorrhizal Networks.* PLOS One 5(10): e13324. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0013324 (June 8, 2015).
+Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639). doi: 10.1101/gad.11.13.1621
