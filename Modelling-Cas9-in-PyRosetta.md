@@ -16,6 +16,11 @@ Nishimasu et al. (2014) - [Cas9 binding sgRNA and ssDNA](http://www.rcsb.org/pdb
 
 
 #References
+
+***
+
 Anders, Carolin, Ole Niewoehner, Alessia Duerst, and Martin Jinek. 2014. “Structural Basis of PAM-Dependent Target DNA Recognition by the Cas9 Endonuclease.” Nature 513 (7519): 569–73. doi:10.1038/nature13579.
+
 Jiang, Fuguo, and Jennifer A Doudna. 2015. “The Structural Biology of CRISPR-Cas Systems.” Current Opinion in Structural Biology, Folding and binding/Nucleic acids and their protein complexes, 30 (February): 100–111. doi:10.1016/j.sbi.2015.02.002.
+
 Nishimasu, Hiroshi, F. Ann Ran, Patrick D. Hsu, Silvana Konermann, Soraya I. Shehata, Naoshi Dohmae, Ryuichiro Ishitani, Feng Zhang, and Osamu Nureki. 2014. “Crystal Structure of Cas9 in Complex with Guide RNA and Target DNA.” Cell 156 (5): 935–49. doi:10.1016/j.cell.2014.02.001.
