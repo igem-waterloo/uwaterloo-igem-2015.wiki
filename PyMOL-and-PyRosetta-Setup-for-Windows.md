@@ -8,7 +8,7 @@ PyRosetta is fairly simple to install on Windows, assuming Python is installed. 
 1. Get pyreadline from https://pypi.python.org/pypi/pyreadline/2.0 (Download the 64-bit version, pyreadline-2.0.win-amd64.exe). Run the exe once download is complete. (This provides a bunch of tab-completion and other handy features, it isn't necessary, but you want it.)
 1. Get a PyRosetta license. These are free for academic/non-commercial use. Go to: http://c4c.uwc4c.com/express_license_technologies/pyrosetta
 1. Once your license is processed (which should only take a couple minutes), you'll receive an email with a username and password and, a link to the download.
-1. Download the most recent version of the PyRosetta windows. You'll want the exe for the highest numbered **release** version (i.e. PyRosetta.Windows.64Bit.monolith.mode=release.branch=release-r##.exe).
+1. Download the most recent version of the PyRosetta windows from [here](http://www.pyrosetta.org/dow). You'll want the exe for the highest numbered **release** version (i.e. PyRosetta.Windows.64Bit.monolith.mode=release.branch=release-r##.exe).
 1. When the download completes, run the exe to install PyRosetta
 1. Two shortcut should appear on the desktop, one for "iPython PyRosetta shell" and on for "PyMOL PyRosetta Link". Delete the second one, as that link method is not the one we'll be using.
 1. Open the ipython shell using the remaining shortcut. type:
