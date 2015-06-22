@@ -49,6 +49,20 @@ In terms of seeing whether cells are in an immune state, it seems like low level
 #### What are the steps of initiation of R-loop unwinding of DNA?
 * i.e. between PAM site recognition and testing R-loop matching
 
+### CRISPR/Cas9 Group
+
+#### What are the dynamics of indels being caused?
+* Are there left and right indels- do you have to account for which side of the PAM indels happen on?
+* Can you have insertion and deletion at the same event? Does it usually go insertion first, then deletion?
+
+#### If Cas9 binds a matching target, what is the probability of cleavage? 
+* Once bound to a matching target, is there always a cut?
+* Can we express off-targeting as just a change in the binding probability, or do we have to account for frameshifts off-target?
+
+#### If the genome target has been changed with an insertion or deletion, how does that affect probability of binding?
+* For example, can the gRNA just bend around a few nucleotides of indel?
+
+
 ### Relevant for many folks
 
 #### What plant defenses do we need to take into account for this model?
