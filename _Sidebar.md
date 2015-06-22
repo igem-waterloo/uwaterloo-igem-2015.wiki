@@ -4,6 +4,7 @@
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
 [sgRNA Swap](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Swap)  
 [Target Plasmid Construction](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Target-Plasmid-Construction)  
+[Gibson Assembly Attempts](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Gibson-Assembly-Attempts)
 
 **Math Modelling**  
 [Cauliflower Mosaic Virus (CaMV)](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
