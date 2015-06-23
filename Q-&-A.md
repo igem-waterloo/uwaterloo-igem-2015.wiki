@@ -7,7 +7,8 @@ These are our lingering questions that we are hoping to get everyone's input on.
 #### How exactly does CaMV get out of the cell and into another?
 * Microtubule growth (CAUSED by CaMV?), plasmodesmata (how all plant cells share information), lysis?, cellular highway/leaf vasculature entry
 * How from one part of the plant to another -> i.e. not cell-cell but in e.g. xylem & phloem
-* Does it secrete or lyse?
+
+* Does it secrete or lyse? CaMV just secretes, no lysis, according to page of [this dissertation](https://etd.ohiolink.edu/!etd.send_file?accession=toledo1393863253&disposition=inline).
 
 _Partial answer: I got most of my understanding from Carrington et al. 1996. Tromas et al. 2014 also has a bit, with the upward-directed viral movement in the vasculature, but I haven't read their reference._
 
