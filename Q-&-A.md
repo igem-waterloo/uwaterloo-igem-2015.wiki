@@ -18,19 +18,6 @@ _Apparently inclusion bodies prevent release of lots of viral particles until an
 * Just wilting? Of leaves or whole plants? -> does wilting indicate systemic infection, or just local?
 * **How long after infection until we see symptoms?**
 
-#### How do cells change state? Is there an immune state
-
-From Conrath, Uwe. “Systemic Acquired Resistance.” Plant Signaling & Behavior 1.4 (2006): 179–184. [PubMed](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2634024/):
-
-Systemic Acquired Resistance (SAR) refers to how a plant develops an enhanced resistance to further pathogen attacks after an initial one. It is known that a graft of an infected leaf can lead to SAR in the roots of a plant, so there is some long-distance signal for SAR, but its identity is unknown. Some results suggest it is Salicylic Acid (SA) is the long-distance signal, some suggest lipid signalling is involved. Bursts of H2O2 and "micro Hypersensitive Reponse" lesions seem to show the process of acquiring resistance. But yeah, there's no one established signal.
-
-SAR is an immune state in that it "primes" the plants against further infection by having defence genes be activated either faster or stronger. The biochemistry of this is still unclear, but SA is clearly an important signal- it seems like low doses of it set up  genes for activation and higher doses actually activate defence genes. The gene *npr1* and a MAP kinase seem important for priming also.
-
-In terms of seeing whether cells are in an immune state, it seems like low levels of SA are *potentially* indicative of it, but it also appears that not all cells in a particular area of the plant have SAR. There are not discrete states of immune/resistant but it also doesn't vary continuously- you can definitely state that some cells are not in an SAR state.
-
-* Systemic immunity? Response to effector proteins that leads to combat of packaging
-* How does the plant change state? What shows that there is a systemic infection?
-
 ### Viral Assembly
 
 #### What role to do inclusion bodies play in viral replication?
@@ -73,3 +60,15 @@ In terms of seeing whether cells are in an immune state, it seems like low level
 * Can we black box apoptosis (hypersensitive reponse) with an input/output response? e.g. forward lookup on Yang et al.?
 
 ## Answered Questions
+
+#### How do cells change state? Is there an immune state?
+
+Paraphrased from Conrath, Uwe. “Systemic Acquired Resistance.” Plant Signaling & Behavior 1.4 (2006): 179–184. [PubMed](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2634024/):
+
+>> Systemic Acquired Resistance (SAR) refers to how a plant develops an enhanced resistance to further pathogen attacks after an initial one. It is known that a graft of an infected leaf can lead to SAR in the roots of a plant, so there is some long-distance signal for SAR, but its identity is unknown. Some results suggest it is Salicylic Acid (SA) is the long-distance signal, some suggest lipid signalling is involved. Bursts of H2O2 and "micro Hypersensitive Reponse" lesions seem to show the process of acquiring resistance. But yeah, there's no one established signal.
+
+>> SAR is an immune state in that it "primes" the plants against further infection by having defence genes be activated either faster or stronger. The biochemistry of this is still unclear, but SA is clearly an important signal- it seems like low doses of it set up  genes for activation and higher doses actually activate defence genes. The gene *npr1* and a MAP kinase seem important for priming also.
+
+>> In terms of seeing whether cells are in an immune state, it seems like low levels of SA are *potentially* indicative of it, but it also appears that not all cells in a particular area of the plant have SAR. There are not discrete states of immune/resistant but it also doesn't vary continuously- you can definitely state that some cells are not in an SAR state.
+
+A **systemic infection** is just one in which the virus is no longer just locally spreading by cell-to-cell movement, but has accessed the vascular tissue (usually the phloem) and been transported across larger areas (Rodrigo et al., 2014).
