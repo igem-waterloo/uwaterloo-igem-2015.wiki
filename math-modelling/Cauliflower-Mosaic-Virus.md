@@ -75,6 +75,40 @@ Block quote from Klessig et al to condense and re-write (goes into more detail o
 
 > At somewhat later times, resistant plants often develop a hypersensitive response (HR), in which necrotic lesions form at the site(s) of pathogen or elicitor entry (5, 7). The localized cell death associated with the HR resembles animal programmed cell death, and it may help prevent the pathogen from spreading to uninfected tissues. Just before or concomitant with the appearance of a HR is the increased synthesis of several families of pathogenesis-related (PR) proteins in the inoculated leaves (8). Many of these proteins have been shown to exhibit antimicrobial activity either in vitro or in vivo. PR proteins are subsequently expressed in the uninoculated portions of the plant, concurrent with the development of a long lasting, broad-based resistance known as systemic acquired resistance (SAR) (9). Because of this correlation, increased PR gene expression is frequently used as a marker for SAR. Interestingly, although plants lack a circulatory system and do not produce antibodies, SAR shares several common characteristics with the innate immune system of animals.
 
+### Inclusion Body Structure and Formation
+
+#### Electron-Dense Inclusion Bodies
+
+
+#### Electron-Lucent Inclusion Bodies
+
+##### ELIB Structure and Function
+- Late in the infection cycle each cell has one large ELIB (Khelifa et al., 2007; Martinière et al., 2009)
+- The ELIB primarily consists of P2 and virion-free P3, but also contains ~5% of virions in each cell (Drucker et al., 2002)
+- It's function is to aid in host-host transmission (Drucker et al., 2002; Khelifa et al., 2007)
+- The ELIB spatially separates P2 from virions, this is thought to allow P2 to bind to aphid stylet first which allows P3-associated virions to then bind to the stylet (Drucker et al., 2002; Khelifa et al., 2007)
+- P2 is known to form oligomers of 200-300 subunits and may "polymerize as long paracrystalline filaments" (Blanc et al., 1993; Hebrard et al, 2001)
+- P2 likes to bind to things such as aphid stylets (Drucker et al., 2002), P3:virion (Drucker et al., 2002; Plisson et al., 2005), microtubules (Karasev et al., 1992), actin (Prokhnevsky et al., 2005), and itself (see note above)
+- ADD MORE LATER
+
+##### ELIB Formation
+- **Stage one** of ELIB formation is the accumulation of P2 in viroplasms
+- P2 is produced in the EDIBs (Khelifa et al., 2010)
+- P2 production is transactivated by P6 (Khelifa et al., 2010)
+- In order to be translated, ORF II must be spliced from 35S RNA (Kiss-Lászlóet al., 1995; Froissart et al., 2004)
+- **Stage two** of ELIB formation is the movement of P2/P3 along cytoskeleton
+- As stated above, P2 associates with microtubules and actin filaments
+- The P2 is transported along microtubules to a single large IB (Martinière et al., 2009)
+- It's unknown if transport along microtubules is passive or if cellular motors are used
+- P3 associates with P2 as it's transported, it comes along for the ride (Martinière et al., 2009)
+- **Stage three** is a single large inclusion body, the results of all P2 and virion-free P3 being transported along microtubules (Martinière et al., 2009)
+
+- ELIB formation is very similar to how aggresomes form in animal cells and how viroplasms form in animal viral infections, but not too similar to CaMV EDIB formation (Martinière et al., 2009)
+- Animal cells have a microtubule-organizing centre, misfolded protein in the cell is transported along microtubules to the MTOC where it aggregates to form an aggresome
+- The aggresome sequesters misfolded proteins so they cannot harm the cell
+- Many plant viruses hijack the aggresome formation machinery to produce their own viroplasms
+- Viroplasms are viral factories that protect viral formation from plant defenses
+- For citations of above, see the section "Why is there exactly one ELIB per infected cell?" in Martinière et al., 2009
 
 ### References
 
@@ -87,3 +121,15 @@ Block quote from Klessig et al to condense and re-write (goes into more detail o
 7. Yang, Y., Shah, J., Klessig, D.F. (1997). *Signal perception and transduction in plant defense responses*. Genes & Development (Vol. 11, p. 1621-1639).  ISSN: 0890-9369
 8. Yasaka, R., Nguyen, H.D., Ho, S.Y.W., Duchêne, S., Korkmaz, S., Katis, N. et al. (2014) 
 *The Temporal Evolution and Global Spread of Cauliflower mosaic virus, a Plant Pararetrovirus*. PLoS ONE 9(1): e85641. doi:10.1371/journal.pone.0085641
+
+##### Ref to add
+1. Drucker M, Froissart R, Hébrard E, Uzest M, Ravallec M, Espérandieu P, Mani JC, Pugnière M, Roquet F, Fereres A, Blanc S. 2002. Intracellular distribution of viral gene products regulates a complex mechanism of Cauliflower mosaic virus acquisition by its aphid vector. Proc. Natl. Acad. Sci. U. S. A. 99:2422–2427.
+2. Khelifa, M., Journou, S., Krishnan, K., Gargani, D., Espérandieu, P., Blanc, S. and Drucker, M. (2007) Electron-lucent inclusion bodies are structures specialized for aphid transmission of cauliflower mosaic virus. J. Gen. Virol. 88, 2872–2880. 
+3. Martinière, A., Gargani, D., Uzest, M., Lautredou, N., Blanc, S. and Drucker, M. (2009), A role for plant microtubules in the formation of transmission-specific inclusion bodies of Cauliflower mosaic virus. The Plant Journal, 58: 135–146. doi: 10.1111/j.1365-313X.2008.03768.x
+4. Blanc S, Schmidt I, Kuhl G, Esperandieu P, Lebeurier G, Hull R, Cerutti M, Louis C. Paracrystalline structure of cauliflower mosaic virus aphid transmission factor produced both in plants and in a heterologous system and relationship with a solubilized active form. Virology. 1993;197:283–292.
+5. Hebrard, E., Drucker, M., Leclerc, D., Hohn, T., Uzest, M., Froissart, R., … Blanc, S. (2001). Biochemical Characterization of the Helper Component of Cauliflower Mosaic Virus. Journal of Virology, 75(18), 8538–8546. doi:10.1128/JVI.75.18.8538-8546.2001
+6. Plisson, C., Uzest, M., Drucker, M., Froissart, R., Dumas, C., Conway, J., Thomas, D., Blanc, S. and Bron, P. (2005) Structure of the mature P3-virus particle complex of cauliflower mosaic virus revealed by cryo-electron microscopy. J. Mol. Biol. 346, 267–277.
+7. Karasev, A.V., Kashina, A.S., Gelfand, V.I. and Dolja, V.V. (1992) HSP70-related 65 kDa protein of beet yellows closterovirus is a microtubule-binding protein. FEBS Lett. 304, 12–14.
+8. Prokhnevsky, A.I., Peremyslov, V.V. and Dolja, V.V. (2005) Actin cytoskeleton is involved in targeting of a viral Hsp70 homolog to the cell periphery. J. Virol. 79, 14421–14428.
+9. Froissart, R., Uzest, M., Ruiz-Ferrer, V., Drucker, M., Hébrard, E., Hohn, T. and Blanc, S. (2004) Splicing of Cauliflower mosaic virus 35S RNA serves to downregulate a toxic gene product. J. Gen. Virol. 85, 2719–2725.
+10. Kiss-László, Z., Blanc, S. and Hohn, T. (1995) Splicing of cauliflower mosaic virus 35S RNA is essential for viral infectivity. EMBO J. 14, 3552–3562.
