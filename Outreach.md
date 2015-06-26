@@ -10,9 +10,14 @@ Inspiring the next generation of scientists is an important obligation if we are
 
 ![Waterloo iGEM Lab member shows high school students how to perform gel electrophoresis](https://scontent-ord1-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11178224_1065056166856970_5995820333425816189_n.jpg?oh=6ccaaa8f3491758ab9313932be296a84&oe=55FAF835)
 
-In addition to reaching out to a local high school, we continued our partnership with the SHAD Valley Program by hosting a three day work shop for senior high school students. (Insert comments about exactly what we did).
+In addition to reaching out to a local high school, we continued our partnership with the SHAD Valley Program by hosting a three day work shop for senior high school students. (Insert comments and photos about exactly what we did).
 
 We also ran workshops at the SCB Science Fair and at Fullton High School.
+
+### Elementary School Students
+Outreach isn't just about teaching would-be engineers, scientists, and mathematicians. It's also about inspiring youth to participate and engage in STEM fields, and to be excited by discovery and creativity. We teamed up with Waterloo's Engineering Science Quest to run weekly workshops with students aged 5-7 to give them an introduction to biology to help spur their excitement.
+
+(Insert photos)
 
 ### iGEM Academy Video Series
 
