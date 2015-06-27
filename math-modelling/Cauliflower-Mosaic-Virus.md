@@ -22,7 +22,7 @@ In nature, CaMV is spread through aphid transmission and usually targets Brassic
 1. The virus enters the host cell via an aphid vector.
 2. The virion(s) is transported via NLS to to the nuclear pore and imported into the nucleus.
 3. DNA sequence discontinuities are repaired and the genome is formed into minichromosomes by the histones in the cell.
-4. These mini chromosomes are then translated by RNA Polymerase II (i.e. reverse transcription) into two RNA pieces, the 35S pregenomic RNA and the subgenomic 19S RNA.
+4. These mini chromosomes are then translated by RNA Polymerase II into two RNA pieces, the 35S pregenomic RNA and the subgenomic 19S RNA.
 5. The 19S RNA piece is translated into the P6 protein. Once P6 proteins hit some density (**do we have a number on this?**), they condense into viroplasms (called a cytoplasmic viral factories) and transactivates the translation (i.e. TAV - translational transactivation) of all other viral proteins P1 through P5 from the 35S RNA.
 6. Among these, P5 replicates the genome by reverse transcription using 35S RNA as a template.  
 7. The newly transcribed viral DNA is encapsidated, resulting in generation of virus particles the electron dense inclusion bodies, so new virus particles are created. 
