@@ -40,6 +40,53 @@ As a response to attacks by pathogens, plants can signal this to other plants th
 
 # Mechanisms of Viral Transport
 
+## Long-Distance CaMV Phloem Transport
+Summaries of three relevant papers
+
+### Effects of Host Plant Development and Genetic Determinants on the Long-Distance Movement of Cauliflower Mosaic Virus in Arabidopsis
+Leisner et al. 1993 in The Plant Cell - http://www.ncbi.nlm.nih.gov/pmc/articles/PMC160262/pdf/050191.pdf 
+
+#### Intro
+Researchers used plant skeleton hybridization, a whole plant in situ hybridization technique to show that conditions influencing the rate of plant development dramatically impact the long-distance movement of CaMV. Mature leaves provide nutrients for the plant and don’t need to import them. CaMV follows the flow of photoassimilates (nutrients) from source to sink leaves, so if the leaves are already fully developed they become inaccessible to the virus. 
+
+The connections between phloem parenchyma and the bundle sheath cells (sieve tube elements, companion cells - see https://en.wikipedia.org/wiki/Phloem#/media/File:Phloem_cells.svg for an image of basic phloem structure) are different than the plasmodesmata between other cell types. Previous research showed that mutations in the coat protein or assembly origin of TMV eliminated long-distance transport while cell-to-cell movement was unaffected. 
+
+If a virus successfully invades the vascular system of a susceptible plant, it moves preferentially through prescribed pathways. CaMV is transported along with the flow of photoassimilates and is therefore unable to infect mature leaves. Further, young leaves stop importing viruses before they stop importing nutrients, so the susceptible regions of the plant are reduced throughout the course of development for plants with determinate growth patterns (like Arabidopsis). This paper found that ecotypes of Arabidopsis that flowered quickly appeared resistant to systemic CaMV infection, while plants subjected to suboptimal growth conditions which caused delayed flowering were more susceptible to systemic infection. 
+
+A form of resistance unrelated to developmental constraints was found in an Arabidopsis ecotype known as Enkheim-2 (En-2), which limited viral transport. It appeared to be conferred by a single, dominant trait.
+
+#### Results
+They extended the leaf skeleton hybridization technique to whole plants, hybridizing a labeled viral DNA probe to prepared and fixed Arabidopsis plants. The primer binds to both the virions and viral DNA released from virions during the preparation of the plant skeleton. There were some issues with the method (couldn’t detect small amounts of virus), but it was able to provide good information about systemically infected leaves. They used the standard Arabidopsis ecotype, Columbia (Col-0) and CaMV isolate CM4-184 to establish the validity of their technique. They found vial DNA in the plant’s roots, rosette leaves, flower stalks, and cauline leaves in young plants and in seed pods (siliques) in older plants.
+
+They didn’t determine which specific gene conferred resistance in the En-2, but by crossing it with their wild type (Col-0), they determined it is likely a single gene acting in a dominant pattern.
+
+### Cell-to-Cell and Long Distance Transport of Viruses in Plants
+Carrington, Kasschau, Mahajan, Schaad; The Plant Cell; 1996 - http://www.ncbi.nlm.nih.gov/pmc/articles/PMC161306/pdf/081669.pdf 
+
+#### Cell-to-Cell
+It should be emphasized that besides its role in tubule formation, the CaMV MP displays ssRNA binding activity and limited sequence similarity with the TMV MP (Citovsky et al., 1991; Koonin et al., 1991; Thomas and Maule, 1995b), findings that could reflect multiple modes of CaMV transport.
+
+#### Long Distance
+The entrance into and exit from sieve tube elements are critical points along transport pathway. The plasmodesmata which connects a sieve tube element to its companion cell is special.  There is extensive branching near the companion cell, no ER near the pore on the sieve element side (though it may be present over the pore inside the sieve element), and different gating capacities. 
+
+### Phloem loading and unloading of Cowpea mosaic virus in Vigna unguiculata 
+Silva et al; Journal of General Virology; 2002 - http://jgv.sgmjournals.org/content/journal/jgv/10.1099/0022-1317-83-6-1493?crawler=true&mimetype=application/pdf#F3 
+
+#### Intro
+Viruses spread from infected epidermal cells through the underlying mesophyll cells to the vascular bundles, where it can then spread quickly to distant regions of the plant through the phloem. It is well-known that plant viruses adapt the host’s plasmodesmata using MP to transport their genome/virions into neighbouring cells, but knowledge of vascular movement is much more limited. There are different viral mechanisms used to move between mesophyll cells and to enter/exit vascular cells. 
+
+Unlike Tobacco mosaic virus, CPMV are transported as mature virions (not in absence of CP) through virus-induced tubules that cross the walls of adjacent cells. CPMV represents a large group of viruses (which includes caulimoviruses) that use tubules to guide the movement of virions, but no information is available on the mechanisms for entry/exit into the vasculature (do tubules guide entry/exit into sieve elements?). 
+
+CPMV viruses were made to express GFP, the gene inserted into the CPMV RNA-2 coding region. These recombinant viruses were used to identify preferred sites for viral loading/unloading. This paper might prove useful to us should we decide to visualise the spread of the virus, but as most of its methods involve tools like diamond knives, it might be best to look elsewhere first.
+
+#### Results
+All plant tissues were infected when inoculated at an early stage, as when the cowpea’s third trifoliate leaf was still folded. When plants had a second trifoliate leaf but no third leaf, the virus unloaded in the younger, developing parts of the plant. Plants already in possession of a third leaf supported CPMV replication, but no systemic spread was observed.
+
+In young plants (first trifoliate leaf still folded) the researchers looked at how long it took the virus to spread to different parts of the plant. To determine how long it takes for the virus to enter the vascular system, the researchers would inoculate a leaf and then remove it up to 7 days afterwards. In order for the virus to spread to the rest of the plant, the leaf must have been removed at least two days after the inoculation – by 2 days p.i., CPMV had been loaded into the primary leaf phloem and transported into the stem. Table 1 from http://jgv.sgmjournals.org/content/journal/jgv/10.1099/0022-1317-83-6-1493?crawler=true&mimetype=application/pdf#F3 shows the rate of infection for the cowpea plant.
+
+#### Discussion
+The researchers concluded that the virus spreads to developing leaves, following the flow of photoassimilates, using the cowpea’s phloem. Cowpea mosaic virus could be loaded into the phloem of both major and minor veins, either at the vein terminus, a gap at a vein branch, or the side of a vein. Minor veins seem to be preferred. CPMV is able to directly enter the phloem stream from surrounding parenchyma tissue. It exits exclusively from major veins (prefentially class III veins) and demonstrates a similar pattern of unloading and accumulation as is used by TMV.
+
 ## Intracelluar
 The virus is transported as an icosahedral virion containing its packaged dsDNA (Carrington et al. 1996). Typically, the plant viruses that are transmitted using insect vectors use actin for intracellular transport (Niehl et al, 2013). However, microtubules play an important role in the transport of CaMV (Niehl et al., 2013). 
 
