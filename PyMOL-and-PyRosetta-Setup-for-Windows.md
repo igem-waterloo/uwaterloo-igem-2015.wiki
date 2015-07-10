@@ -35,7 +35,8 @@ Adapted from http://www.pymolwiki.org/index.php/Windows_Install#Pre-compiled_PyM
      `cd C:\PyMOL_Install`  
 1. Assuming you added python to you path earlier, run the command:  
      `python -m pip install --no-index --find-link="%CD%" --pre pymol_launcher-1.0-cp27-none-win_amd64.whl`  
-1. If there are no errors, you should be able start PyMOL using C:\Python27\PyMOL.exe
+  1. If there are errors, try installing the `.whl` files in this order: `numpy`, `Pmw`, `pymol-1.7.6.0`, `pymol_launcher`
+  1. If there are no errors, you should be able start PyMOL using C:\Python27\PyMOL.exe
 1. Create a shortcut on your desktop to make starting PyMOL easier. 
 
 # Linking PyMOL and PyRosetta
