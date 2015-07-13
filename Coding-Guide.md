@@ -7,7 +7,7 @@ We're using Python version 2.7.x (https://www.python.org/downloads/), but you ca
  
 Some quick tips:
 * indents are 4 spaces
-* lines shouldn't exceed 79 characters
+* lines shouldn't exceed 121 characters
 * one newline at EOF (end of file)
 * two newlines between top-level functions and classes, one newline between in-class functions
 * use all lowercase and underscores for variable names and function names
