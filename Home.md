@@ -27,6 +27,8 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 
 ## Policy & Practices
 
+* [Survey Information](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Survey-Information)
+
 ## Teamwide Documentation
 
 * [Q & A](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Q-&-A)
