@@ -19,6 +19,6 @@ Investigation of the crystal structure of the Cas9/sgRNA/DNA target structure be
 
 This means that the sgRNA lower stem can be replaced by any restriction enzyme site beginning with a G, and only one restriction site will be present in the DNA (see image below).
 
-![sgRNA Modification](https://github.com/mglubber/uwaterloo-igem-2015/blob/master/sgRNA_swap/sgRNA_mod_pic.jpg)
+![sgRNA Modification](https://github.com/mglubber/uwaterloo-igem-2015/blob/master/wiki_stuff/sgRNA_mod_pic.jpg)
 
 The non-Watson-Crick pairing means only one restriction site is added to the DNA sequence, so only one location will be cut. This allows the scaffold RNA to be synthesized separately from the guide.
