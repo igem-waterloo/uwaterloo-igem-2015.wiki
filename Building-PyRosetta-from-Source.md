@@ -28,3 +28,18 @@ cmake ../gccxml -DCMAKE_INSTALL_PREFIX:PATH=~/Applications/
 
 make && make install
 ```
+
+1. Install PyGCCXML (download https://sourceforge.net/project/showfiles.php?group_id=118209)
+```
+unzip pygccxml-1.0.0.zip
+cd pygccxml-1.0.0
+python setup.py install --prefix=~/Applications/
+```
+
+1. Install Py++ (download from same site as PyGCCXML)
+```
+unzip Py++-1.0.0.zip
+cd Py++-1.0.0
+python setup.py install --prefix=~/Applications
+```
+
