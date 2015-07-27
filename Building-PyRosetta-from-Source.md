@@ -33,13 +33,24 @@ make && make install
 ```
 unzip pygccxml-1.0.0.zip
 cd pygccxml-1.0.0
-python setup.py install --prefix=~/Applications/
+python setup.py install --user
 ```
 
 1. Install Py++ (download from same site as PyGCCXML)
 ```
 unzip Py++-1.0.0.zip
 cd Py++-1.0.0
-python setup.py install --prefix=~/Applications
+python setup.py install --user
+```
+
+1. Check that all of the above are installed correctly
+```
+python
+>>> import pygccxml, pyplusplus
+>>> print pygccxml.__version__, pyplusplus.__version__
+```
+If installed correctly, the output is
+```
+1.0.0 1.0.0
 ```
 
