@@ -54,3 +54,11 @@ If installed correctly, the output is
 1.0.0 1.0.0
 ```
 
+1. Install Boost (download from http://boost.org or http://sourceforge.net/projects/boost/files/boost/). Most Linux distributions will come with boost. If so, skip to the next step. If not, run the following commands
+```
+tar xvzf boost_1_58_0.tar.gz
+cd boost_1_58_0/
+./bootstrap.sh --prefix=/home/<username>/Applications/
+./b2
+```
+In the bootstrap command, the prefix must be an absolute path
