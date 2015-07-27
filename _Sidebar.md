@@ -22,6 +22,7 @@
 [PyMOL/PyRosetta for Mac](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyMOL-and-PyRosetta-Setup-for-Mac)  
 [Modelling Resources](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Resources)  
 [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)  
+[Building PyRosetta from Source](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Building-PyRosetta-from-Source)  
 
 **Policy & Practices**  
 [Survey Information](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Survey-Information)
