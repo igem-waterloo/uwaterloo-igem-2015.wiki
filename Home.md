@@ -25,6 +25,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 * [Modelling Resources](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Resources)
 * [Modelling Cas9 in PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Cas9-in-PyRosetta)
 * [Building PyRosetta from Source](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Building-PyRosetta-from-Source)
+* [PyRosetta Fold Trees](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/PyRosetta-Fold-Trees)
 
 ## Policy & Practices
 
