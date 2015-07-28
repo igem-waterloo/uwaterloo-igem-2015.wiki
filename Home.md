@@ -5,6 +5,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to try to develop 
 * [sgRNA Swap](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Swap) 
 * [Target Plasmid Construction](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Target-Plasmid-Construction)  
 * [Gibson Assembly Attempts](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Gibson-Assembly-Attempts)
+* [Amino Acid Substitution Rules](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Amino-Acid-Rules)
 
 ## Math Modelling Documentation
 
