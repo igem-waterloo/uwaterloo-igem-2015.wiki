@@ -9,7 +9,10 @@ It is recommended that one uses the default binaries provided by PyRosetta. Howe
 * You are running on a 32Bit system
 
 
-1. Download Academic Version of Rosetta software  
+1. [Download Academic Version of Rosetta software](https://www.rosettacommons.org/software/license-and-download), and extract the archive
+```
+tar xvzf rosetta_bin_linux_####.##.#####_bundle.tgz ~/rosetta_bin_linux
+```
 1. Install Python >= 2.5
 1. [Install Cmake](http://www.cmake.org/install/)
 ```
@@ -62,3 +65,5 @@ cd boost_1_58_0/
 ./b2
 ```
 In the bootstrap command, the prefix must be an absolute path
+
+Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/`
