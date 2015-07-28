@@ -9,18 +9,23 @@ It is recommended that one uses the default binaries provided by PyRosetta. Howe
 * You are running on a 32Bit system
 
 
-1. [Download Academic Version of Rosetta software](https://www.rosettacommons.org/software/license-and-download), and extract the archive
+# Deploying PyRosetta Build Environment
+### Rosetta Source
+[Download Academic Version of Rosetta software](https://www.rosettacommons.org/software/license-and-download), and extract the archive
 ```
 tar xvzf rosetta_bin_linux_####.##.#####_bundle.tgz ~/rosetta_bin_linux
 ```
-1. Install Python >= 2.5
-1. [Install Cmake](http://www.cmake.org/install/)
+### Python
+Install Python >= 2.5. Most systems come with this installed, but if not, head to https://www.python.org/
+
+### CMake
+Like Python, most systems have this installed by default. [Install Cmake](http://www.cmake.org/install/) from here if not
 ```
 ./bootstrap --prefix=~/Applications/
 make
 make install
 ```
-1. Install GCCXML
+### GCCXML
 ```
 mkdir gccxml-cvs
 cd gccxml-cvs
@@ -32,21 +37,19 @@ cmake ../gccxml -DCMAKE_INSTALL_PREFIX:PATH=~/Applications/
 make && make install
 ```
 
-1. Install PyGCCXML (download https://sourceforge.net/project/showfiles.php?group_id=118209)
+### PyGCCXML and Py++
+Download PyGCCXML and Py++ archives from [SourceForge](https://sourceforge.net/project/showfiles.php?group_id=118209), and extract the zip file.
 ```
 unzip pygccxml-1.0.0.zip
 cd pygccxml-1.0.0
 python setup.py install --user
-```
-
-1. Install Py++ (download from same site as PyGCCXML)
-```
+cd ..
 unzip Py++-1.0.0.zip
 cd Py++-1.0.0
 python setup.py install --user
 ```
 
-1. Check that all of the above are installed correctly
+Check that all of the above are installed correctly
 ```
 python
 >>> import pygccxml, pyplusplus
@@ -57,7 +60,8 @@ If installed correctly, the output is
 1.0.0 1.0.0
 ```
 
-1. Install Boost (download from http://boost.org or http://sourceforge.net/projects/boost/files/boost/). Most Linux distributions will come with boost. If so, skip to the next step. If not, run the following commands
+### LibBoost
+Install Boost (download from http://boost.org or http://sourceforge.net/projects/boost/files/boost/). Most Linux distributions will come with boost. If so, skip to the next step. If not, run the following commands
 ```
 tar xvzf boost_1_58_0.tar.gz
 cd boost_1_58_0/
@@ -66,4 +70,8 @@ cd boost_1_58_0/
 ```
 In the bootstrap command, the prefix must be an absolute path
 
-Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/`
+Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
+```
+./BuildBindings.py
+```
+(This takes a very long time, there are lots of files to build)
