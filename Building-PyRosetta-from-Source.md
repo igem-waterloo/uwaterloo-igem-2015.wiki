@@ -70,6 +70,7 @@ cd boost_1_58_0/
 ```
 In the bootstrap command, the prefix must be an absolute path
 
+### Building
 Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
 ```
 ./BuildBindings.py
