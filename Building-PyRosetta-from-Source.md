@@ -10,6 +10,7 @@ It is recommended that one uses the default binaries provided by PyRosetta. Howe
 
 
 # Deploying PyRosetta Build Environment
+## Dependencies
 ### Rosetta Source
 [Download Academic Version of Rosetta software](https://www.rosettacommons.org/software/license-and-download), and extract the archive
 ```
@@ -70,7 +71,7 @@ cd boost_1_58_0/
 ```
 In the bootstrap command, the prefix must be an absolute path
 
-### Building
+## Building
 Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
 ```
 ./BuildBindings.py
