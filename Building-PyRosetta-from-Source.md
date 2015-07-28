@@ -22,7 +22,7 @@ cd rosetta_bin_linux_####.##.#####_bundle/
 cd tools/PyRosetta.develop/
 ./DeployPyRosetta.py
 ```
-This should take some time. If at the end everything installs correctly, skip to [Building PyRosetta](). Otherwise, keep reading the following subsections.
+This should take some time. If at the end everything installs correctly, skip to [Building PyRosetta](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Building-PyRosetta-from-Source#building-pyrosetta). Otherwise, keep reading the following subsections.
 
 ### Python
 Install Python >= 2.5. Most systems come with this installed, but if not, head to https://www.python.org/
