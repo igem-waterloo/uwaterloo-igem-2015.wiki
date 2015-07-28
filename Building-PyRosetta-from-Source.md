@@ -79,9 +79,13 @@ cd boost_1_58_0/
 ```
 In the bootstrap command, the prefix must be an absolute path
 
-## Building
+## Building Rosetta
 Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
 ```
 ./BuildBindings.py
 ```
 (This takes a very long time, there are lots of files to build)
+
+
+# Building PyRosetta
+After successfully deploying PyRosetta build environment copy generated BuildPyRosetta.sh in to main Rosetta source dir: /rosetta/main/source/BuildPyRosetta.sh and run it within this dir in order to build PyRosetta.
