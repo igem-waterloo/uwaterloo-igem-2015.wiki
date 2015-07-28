@@ -16,6 +16,14 @@ It is recommended that one uses the default binaries provided by PyRosetta. Howe
 ```
 tar xvzf rosetta_bin_linux_####.##.#####_bundle.tgz ~/rosetta_bin_linux
 ```
+To easily install all of the following dependencies, run the following:
+```
+cd rosetta_bin_linux_####.##.#####_bundle/
+cd tools/PyRosetta.develop/
+./DeployPyRosetta.py
+```
+This should take some time. If at the end everything installs correctly, skip to [Building PyRosetta](). Otherwise, keep reading the following subsections.
+
 ### Python
 Install Python >= 2.5. Most systems come with this installed, but if not, head to https://www.python.org/
 
