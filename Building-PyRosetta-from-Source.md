@@ -82,7 +82,7 @@ In the bootstrap command, the prefix must be an absolute path
 ## Building Rosetta
 Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
 ```
-./BuildBindings.py -I ~/Applications/include -L ~/Applications/lib
+./BuildBindings.py -I ~/Applications/include -L ~/Applications/lib -L ~/./local/lib
 ```
 (This takes a very long time, there are lots of files to build)
 
