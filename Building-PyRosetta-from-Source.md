@@ -75,14 +75,14 @@ Install Boost (download from http://boost.org or http://sourceforge.net/projects
 tar xvzf boost_1_58_0.tar.gz
 cd boost_1_58_0/
 ./bootstrap.sh --prefix=/home/<username>/Applications/
-./b2
+./b2 install
 ```
 In the bootstrap command, the prefix must be an absolute path
 
 ## Building Rosetta
 Test the installation by navigating to `~/rosetta_bin_linux/main/source/src/python/bindings/` and run
 ```
-./BuildBindings.py
+./BuildBindings.py -I ~/Applications/include -L ~/Applications/lib
 ```
 (This takes a very long time, there are lots of files to build)
 
