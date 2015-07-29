@@ -17,7 +17,7 @@ This will install the version of PyMOL which is hosted on Ubuntu's package direc
 ## Set up Directory Structure
 1. In the same directory as the PyRosetta folder, create another folder called working.
 2. Within the working directory create folders pdb/, results/, and scripts/
-3. Create subdirectories pdb/wt/ and results/batch
+3. Create subdirectories pdb/wt/, results/batch/, and results/batch/log/
 4. Download the files dock_variants.py, results.csv, and dock_caller.sh into the scripts directory.
 
 This sets up a directory structure that scripts can be called from different computers without errors.
