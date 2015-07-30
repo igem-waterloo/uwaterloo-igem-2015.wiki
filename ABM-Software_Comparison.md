@@ -2,7 +2,7 @@
 
 Table showing everything we want the ABM to do (e.g. each agent has a spread that is an f(t), 3D models) and whether it's "achieved" (green), "in progress" (yellow), "not possible" (red) for both MASON and NetLogo.
 
-#(To [edit table](http://www.tablesgenerator.com/markdown_tables) )
+(To [edit table](http://www.tablesgenerator.com/markdown_tables) )
 
 | Criterion                                                   | NetLogo                                       | MASON |
 |-------------------------------------------------------------|-----------------------------------------------|-------|
