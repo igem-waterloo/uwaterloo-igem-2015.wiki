@@ -6,16 +6,16 @@ Table showing everything we want the ABM to do (e.g. each agent has a spread tha
 
 | Criterion                                                   | NetLogo                                       | MASON        |
 |-------------------------------------------------------------|-----------------------------------------------|--------------|
-| Different kinds of agent for different cells                | Achieved                                      | ?            |
-| Control over # connections                                  | Acheived                                      |              |
-| Dynamic connections between cells.                          | Easy                                          | ?            |
-| Killing agents (apoptosis)                                  | Achieved                                      | ?            |
-| Arbitrary number of states (for MOI)                        | In progress (well supported)                  | ?            |
-| ODEs (complex rules) within each agent                      | Probably not                                  | ?            |
-| Time behaviour – arbitrary function of time since infection | Not easily - may have to insert Java function | ?            |
-| Easy to use?                                                | Yes                                           |              |
-| Speed                                                       | Good; number of cells limited                 |              |
-| Nice visualizations?                                        | Achieved -- decent. Hard to get really good.  |              |
+| Different kinds of agent for different cells                | Achieved                                      | Achieved            |
+| Control over # connections                                  | Acheived                                      | Not as easy as we like             |
+| Dynamic connections between cells.                          | Easy                                          |             |
+| Killing agents (apoptosis)                                  | Achieved                                      | Achieved            |
+| Arbitrary number of states (for MOI)                        | In progress (well supported)                  | Achieved            |
+| ODEs (complex rules) within each agent                      | Probably not                                  | Probably            |
+| Time behaviour – arbitrary function of time since infection | Not easily - may have to insert Java function | Almost done            |
+| Easy to use?                                                | Yes                                           | It's Java             |
+| Speed                                                       | Good; number of cells limited                 | Good, my Macbook Air can get ~40000 cells            |
+| Nice visualizations?                                        | Achieved -- decent. Hard to get really good.  | Ok, but charts are a pain...can use outside software             |
 | 3D models?                                                  | Maybe                                         | Lots of work |
 
 ## Install/Setup Instructions (wait until we pick one)
