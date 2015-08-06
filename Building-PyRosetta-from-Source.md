@@ -18,7 +18,7 @@ tar xvzf rosetta_bin_linux_####.##.#####_bundle.tgz ~/rosetta_bin_linux
 ```
 To easily install all of the following dependencies, run the following:
 ```
-cd rosetta_bin_linux_####.##.#####_bundle/
+cd rosetta_bin_linux/
 cd tools/PyRosetta.develop/
 ./DeployPyRosetta.py
 ```
