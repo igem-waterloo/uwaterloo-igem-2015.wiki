@@ -75,7 +75,7 @@ Install Boost (download from http://boost.org or http://sourceforge.net/projects
 tar xvzf boost_1_58_0.tar.gz
 cd boost_1_58_0/
 ./bootstrap.sh --prefix=/home/<username>/Applications/
-./b2 install
+./b2 install --prefix=/home/<username>/Applications/
 ```
 In the bootstrap command, the prefix must be an absolute path
 
