@@ -18,7 +18,11 @@ Table showing everything we want the ABM to do (e.g. each agent has a spread tha
 | Nice visualizations?                                        | Achieved -- decent. Hard to get really good.  | Ok, but charts are a pain...can use outside software             |
 | 3D models?                                                  | Maybe                                         | Lots of work |
 
-## Install/Setup Instructions (wait until we pick one)
+## Install/Setup Instructions 
+The installation/setup for NetLogo is fairly simple: press the Download button on this page (I don't think you actually need to fill out any of the fields): https://ccl.northwestern.edu/netlogo/download.shtml
+
+To edit the code for the model, 'open' the file from inside the NetLogo program
+
 
 ## Parameters for both software
 (I don't think "software" is a countable noun)
