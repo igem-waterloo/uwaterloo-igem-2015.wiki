@@ -5,7 +5,6 @@
 [sgRNA Swap](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/sgRNA-Swap)  
 [Target Plasmid Construction](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Target-Plasmid-Construction)  
 [Gibson Assembly of pCAMBIA](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Gibson-Assembly-Attempts)
-[Local Agriculture Outreach and Acquiring Virus Testing Facility](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Local-Agriculture-Outreach-and-CaMV-Testing-Facility)
 
 **Math Modelling**  
 [Cauliflower Mosaic Virus (CaMV)](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
@@ -29,6 +28,7 @@
 
 **Policy & Practices**  
 [Survey Information](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Survey-Information)
+[Local Agriculture Outreach and Acquiring Virus Testing Facility]([Local Agriculture Outreach and Acquiring Virus Testing Facility]([Local Agriculture Outreach and Acquiring Virus Testing Facility](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Local-Agriculture-Outreach-and-CaMV-Testing-Facility)))
 
 **Teamwide Documentation**  
 [Q & A](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Q-&-A)  
