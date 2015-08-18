@@ -8,6 +8,7 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to develop our wik
 * [Amino Acid Substitution Rules](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Amino-Acid-Rules)
 * [pCAMBIA Construct] (https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/pCAMBIA-Construct)
 * [Local Agriculture Outreach and Acquiring CaMV Testing Facility] (https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Local-Agriculture-Outreach-and-CaMV-Testing-Facility)
+* [_Arabidopsis_ Plant Care] (https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Arabidopsis-Plant-Care)
 
 ## Math Modelling Documentation
 
