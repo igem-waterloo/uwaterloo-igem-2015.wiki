@@ -7,6 +7,8 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to develop our wik
 * [Gibson Assembly Attempts](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Gibson-Assembly-Attempts)
 * [Amino Acid Substitution Rules](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Amino-Acid-Rules)
 * [pCAMBIA Construct] (https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/pCAMBIA-Construct)
+* [Local Agriculture Outreach and Acquiring CaMV Testing Facility] (https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Local-Agriculture-Outreach-and-CaMV-Testing-Facility)
+
 ## Math Modelling Documentation
 
 * [Cauliflower Mosaic Virus (CaMV) Genome and Life Cycle](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Cauliflower-Mosaic-Virus)  
