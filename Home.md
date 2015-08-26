@@ -2,9 +2,9 @@ This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to develop our wik
 
 ## Project
 * [Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Description)
-* [Results]()
-* [Design]()
-* [Requirements]()
+* [Results](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Results)
+* [Design](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Design)
+* [Requirements](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Requirements)
 
 ## Lab & Design Documentation
 * [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)
