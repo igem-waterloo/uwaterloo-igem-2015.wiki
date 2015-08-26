@@ -1,10 +1,10 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
 **Project**  
-[Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Project-Description)  
-[Results]()  
-[Design]()  
-[Requirements]()  
+[Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Description)  
+[Results](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Results)  
+[Design](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Design)  
+[Requirements](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Requirements)  
 
 **Lab & Design Documentation**  
 [Measurement Interlab Study](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Measurement-Interlab-Study)  
