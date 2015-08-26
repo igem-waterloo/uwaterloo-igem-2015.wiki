@@ -1,7 +1,7 @@
 This year, [Waterloo iGEM](http://igem.uwaterloo.ca) is going to develop our wiki in a more ongoing way by hosting a draft wiki here, on our GitHub page. You'll be able to see our polished, edited wiki on [our iGEM team site](http://2015.igem.org/Team:Waterloo) closer to the Jamboree.
 
 ## Project
-* [Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Project-Description)
+* [Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Description)
 * [Results]()
 * [Design]()
 * [Requirements]()
