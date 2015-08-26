@@ -1,6 +1,6 @@
 [Home](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki)
 
-**Project**
+**Project**  
 [Description](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Project-Description)  
 [Results]()  
 [Design]()  
