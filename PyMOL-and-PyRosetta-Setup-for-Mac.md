@@ -10,7 +10,7 @@ Adapted from: http://www.pyrosetta.org/dow and http://www.pyrosetta.org/document
 6. Once you're in the directory, start python by typing `python` in the terminal, and import the PyRosetta library with the following commands `import rosetta` then `rosetta.init()` following that.
 7. If no errors or complaints have been made by your machine, congratulations, you have just installed software that is notoriously difficult to install!
 
-**NOTE**:At the moment, we are using the monolith.mac.release-55 release, so if this happens to change, update it accordingly in the instructions above.
+**NOTE**: At the moment, we are using the monolith.mac.release-55 release, so if this happens to change, update it accordingly in the instructions above.
 
 ## For Mac OSX + Package Manager (i.e.: homebrew)
 Unfortunately, for Mac users that use either homebrew, fink, or macports, PyRosetta must be built from source (i.e.: from actual Rosetta), since custom versions of python are used when one of the above are installed. If you don't know what fink, homebrew, fink, or macports is, you probably don't have it installed so use the instructions above.
@@ -23,7 +23,7 @@ Unfortunately, for Mac users that use either homebrew, fink, or macports, PyRose
 ## Installing the GUI
 Although the latest version of PyMol is paid, we are still able to get a free copy from source forge.  
 1. Go on http://sourceforge.net/projects/pymol/files/Legacy/ and select the click on the last link that says `macpymol-0_99rc6.tar.gz`  
-2. Installation should be relatively straight-forward from here since it is similar to installing another Mac application, where you un-tar the file, and drag the .app file into Applications and run it.
+2. Installation should be relatively straight-forward from here since it is similar to installing another Mac application, where you un-tar the file, and drag the .app file into Applications and run it; if that doesn't work enter the working directory using the terminal (where the folder containing the app is located, it is recommended you create a new "Workspace" if you don't have one) and type in `pymol`.
 
 **NOTE:** for mac users with the homebrew package manager installed, there is a way to install it using brew. Please click on this [link](http://www.pymolwiki.org/index.php/MAC_Install#Installing_PyMOL_with_Homebrew) for further instructions.
 
