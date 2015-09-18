@@ -18,7 +18,6 @@
 [CRISPR/Cas9 Targeting](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/CRISPR-Cas9-Targeting)  
 [Modelling Viral Assembly](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Viral-Assembly)  
 [Modelling Viral Spread](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-Viral-Spread)  
-[Modelling CRISPR/Cas9](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Modelling-CRISPR-Cas9)
 
 **Bioinformatics/Coding**  
 [Coding Guide](https://github.com/igem-waterloo/uwaterloo-igem-2015/wiki/Coding-Guide)  
