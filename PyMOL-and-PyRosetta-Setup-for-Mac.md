@@ -2,7 +2,7 @@
 Adapted from: http://www.pyrosetta.org/dow and http://www.pyrosetta.org/documentation#TOC-Building-PyRosetta-from-source
 ## For Mac OSX (ran vanilla)
 1. A license must be obtained prior to installation, to obtain an academic license (it's free by the way) please visit this [site](http://c4c.uwc4c.com/express_license_technologies/pyrosetta) to get one.
-2. After obtaining a license, go back to the [download page](http://www.pyrosetta.org/dow) choose the PyRosetta monolith release for Mac.
+2. After obtaining a license, go back to the [download page](http://www.pyrosetta.org/dow) choose the PyRosetta monolith release for Mac. Note: Do not use the download link provided in the license email for Mac and Linux installation - it does not include the latest version! Use the links on the download page instead.
 3. Create a new directory (new folder) in the space you'd like it installed in (I would personally recommend creating a workspace directory and then un-tarring the pyrosetta.tar.bz2 in workspace, so the path to the .tar.bz2 file would be `users/'YOURUSERNAME'/workspace/PyRosetta.monolith.mac.release-55.tar.bz2`
 4. In the terminal type in 
 `tar -vjxf PyRosetta-monolith.mac.release-55.tar.bz2` to un-tar the file, or alternatively just click on it to decompress it (only perform one of these).
