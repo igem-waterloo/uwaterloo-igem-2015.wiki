@@ -1,5 +1,5 @@
 #What is a Fold Tree#
-A fold tree in PyRosetta specifies how residues in the pbd file are connected to each other. The fold tree has two main components - jump edges and peptide edges. Peptide edges specify the order of connectivity between peptides in one polymer from start to end. For example, a 100 residue protein folded from the middle out would have two edges, 50 to 1, and 50 to 100. 
+A fold tree in PyRosetta specifies how residues in the pdb file are connected to each other. The fold tree has two main components - jump edges and peptide edges. Peptide edges specify the order of connectivity between peptides in one polymer from start to end. For example, a 100 residue protein folded from the middle out would have two edges, 50 to 1, and 50 to 100. 
 Jump edges specify connection between residues that are not part of the peptide sequence. For example, if residue x is connected to residue y in some way such that y != x+/-1, the connection will be specified using a jump edge. This is useful for defining the connection between two separate chains for docking
 
 #Cas9 Fold Trees#
